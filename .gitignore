@@ -1,0 +1,18 @@
+# Secrets & OAuth tokens (NEVER commit!)
+token.json
+client_secret*.json
+client_secrets*.json
+
+# Python & virtualenvs
+.venv/
+__pycache__/
+*.pyc
+
+# Generated media, logs & temp files
+output/
+logs/
+final/*.mp4
+final/*_metadata.json
+preview_*.mp4
+assets/temp_scenes/
+.DS_Store
