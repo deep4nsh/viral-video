@@ -16,8 +16,9 @@ import shutil
 import random
 import asyncio
 import subprocess
+import hashlib
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 
 BASE_DIR = Path(__file__).resolve().parent
 ASSETS_DIR = BASE_DIR / "assets"
@@ -54,6 +55,50 @@ SCENE_ASSETS = {
     "dr_hoot_pointing": ASSETS_DIR / "scene_dr_hoot_pointing.jpg",
     "avatar_face": ASSETS_DIR / "avatar_face.jpg"
 }
+
+# Global production preset applied to every Short
+VIDEO_PRESET = {
+    "split_threshold_sec": 3.2,   # Split scenes >3.2s into 2 rapid cuts (~2.2-2.9s each)
+    "enhance_contrast": 1.12,
+    "enhance_color": 1.15,
+    "enhance_sharpness": 1.22,
+    "enhance_brightness": 1.03,
+    "bg_music_pool": [
+        "hitman_epic.mp3",
+        "relent_tension.mp3",
+        "sovereign_history.mp3",
+        "the_escalation.mp3",
+        "smoking_gun.mp3",
+        "comfortable_mystery_2.mp3",
+    ],
+    "bg_volume": 0.13,
+    "progress_bar_height": 7,
+}
+
+def select_bg_music(topic: dict) -> Path | None:
+    """Selects a fitting background score for the topic from the curated pool."""
+    explicit = topic.get("bg_music")
+    if explicit:
+        p = ASSETS_DIR / explicit
+        if p.exists():
+            return p
+
+    available = [ASSETS_DIR / name for name in VIDEO_PRESET["bg_music_pool"] if (ASSETS_DIR / name).exists()]
+    if not available:
+        return None
+
+    # Deterministic per-topic selection so consecutive videos vary automatically
+    tid = topic.get("id", "default")
+    digest = int(hashlib.md5(tid.encode("utf-8")).hexdigest(), 16)
+    return available[digest % len(available)]
+
+def enhance_scene_image(img: Image.Image) -> Image.Image:
+    """Applies cinematic color, contrast, brightness, and sharpness enhancement."""
+    img = ImageEnhance.Brightness(img).enhance(VIDEO_PRESET["enhance_brightness"])
+    img = ImageEnhance.Contrast(img).enhance(VIDEO_PRESET["enhance_contrast"])
+    img = ImageEnhance.Color(img).enhance(VIDEO_PRESET["enhance_color"])
+    img = ImageEnhance.Sharpness(img).enhance(VIDEO_PRESET["enhance_sharpness"])
+    return img
 
 TOPIC = {
     "id": "napoleon_rabbits",
@@ -170,22 +215,52 @@ def create_circular_avatar(avatar_img, size, glow_phase):
     draw_ring.ellipse((2, 2, size + 14, size + 14), outline=(255, 255, 255, 140), width=2)
     return output
 
-def build_scene_schedule(script_segments, total_duration):
-    """Calculates exact start and end times for each visual shot."""
+def build_scene_schedule(script_segments, total_duration, available_keys=None):
+    """Calculates exact start and end times for each visual shot, auto-splitting long scenes into rapid B-roll cuts."""
+    available_keys = set(available_keys or [])
+    alt_motions = ["fast_push", "whip_pan_right", "dramatic_pull", "whip_pan_left", "punch_zoom"]
     schedule = []
     total_weights = sum(s[1] for s in script_segments)
     curr = 0.0
-    for idx, seg in enumerate(script_segments):
+    shot_idx = 0
+
+    for seg in script_segments:
         text, weight, scene_key, motion_type = seg
         seg_duration = (weight / total_weights) * total_duration
-        schedule.append({
-            "idx": idx,
-            "scene_key": scene_key,
-            "motion": motion_type,
-            "start": curr,
-            "end": curr + seg_duration,
-            "text": text
-        })
+        sub_key = f"{scene_key}_b"
+        is_outro = scene_key in ["outro", "shot_14", "scene_dr_hoot_pointing"]
+
+        if not is_outro and seg_duration > VIDEO_PRESET["split_threshold_sec"] and sub_key in available_keys:
+            half = seg_duration / 2.0
+            schedule.append({
+                "idx": shot_idx,
+                "scene_key": scene_key,
+                "motion": motion_type,
+                "start": curr,
+                "end": curr + half,
+                "text": text
+            })
+            shot_idx += 1
+            next_motion = alt_motions[shot_idx % len(alt_motions)]
+            schedule.append({
+                "idx": shot_idx,
+                "scene_key": sub_key,
+                "motion": next_motion,
+                "start": curr + half,
+                "end": curr + seg_duration,
+                "text": text
+            })
+            shot_idx += 1
+        else:
+            schedule.append({
+                "idx": shot_idx,
+                "scene_key": scene_key,
+                "motion": motion_type,
+                "start": curr,
+                "end": curr + seg_duration,
+                "text": text
+            })
+            shot_idx += 1
         curr += seg_duration
     return schedule
 
@@ -209,19 +284,19 @@ def get_scene_frame(scene_img, t_rel, dur, motion_type, target_w=1080, target_h=
     nw, nh = int(sw * base_scale), int(sh * base_scale)
     progress = max(0.0, min(1.0, t_rel / max(0.1, dur)))
 
-    if motion_type == "fast_push":
+    if motion_type in ("fast_push", "push_in"):
         zoom = 1.05 + 0.24 * (progress ** 0.8)
         pan_x = int(25 * math.sin(progress * math.pi))
         pan_y = int(20 * progress)
-    elif motion_type == "dramatic_pull":
+    elif motion_type in ("dramatic_pull", "zoom_out"):
         zoom = 1.28 - 0.22 * (progress ** 0.8)
         pan_x = int(20 * math.cos(progress * math.pi))
         pan_y = int(-15 * progress)
-    elif motion_type == "whip_pan_left":
+    elif motion_type in ("whip_pan_left", "pan_left"):
         zoom = 1.14
         pan_x = int(100 - 200 * progress)
         pan_y = int(15 * math.sin(progress * 2 * math.pi))
-    elif motion_type == "whip_pan_right":
+    elif motion_type in ("whip_pan_right", "pan_right"):
         zoom = 1.14
         pan_x = int(-100 + 200 * progress)
         pan_y = int(15 * math.cos(progress * 2 * math.pi))
@@ -242,7 +317,7 @@ def get_scene_frame(scene_img, t_rel, dur, motion_type, target_w=1080, target_h=
         pan_y += int(shake * math.cos(t_rel * 40))
 
     zw, zh = int(nw * zoom), int(nh * zoom)
-    scaled = scene_img.resize((zw, zh), Image.Resampling.BILINEAR)
+    scaled = scene_img.resize((zw, zh), Image.Resampling.BICUBIC)
 
     crop_x = max(0, min(zw - target_w, (zw - target_w) // 2 + pan_x))
     crop_y = max(0, min(zh - target_h, (zh - target_h) // 2 + pan_y))
@@ -261,19 +336,20 @@ def render_multi_scene_shorts(audio_path, duration, timed_subs, out_video_path, 
     for k, p in active_assets.items():
         if Path(p).exists():
             try:
-                loaded_scenes[k] = Image.open(p).convert("RGB")
+                raw_im = Image.open(p).convert("RGB")
+                loaded_scenes[k] = raw_im if k == "avatar_face" else enhance_scene_image(raw_im)
             except Exception as e:
                 print(f"Warning: could not open {p} for {k}: {e}, using default.")
-                loaded_scenes[k] = Image.open(default_bg).convert("RGB")
+                loaded_scenes[k] = enhance_scene_image(Image.open(default_bg).convert("RGB"))
         else:
             print(f"Warning: asset {p} not found for [{k}], using default.")
-            loaded_scenes[k] = Image.open(default_bg).convert("RGB")
+            loaded_scenes[k] = enhance_scene_image(Image.open(default_bg).convert("RGB"))
 
     avatar_face_img = loaded_scenes.get("avatar_face")
     if not avatar_face_img:
         avatar_face_img = Image.open(ASSETS_DIR / "avatar_face.jpg").convert("RGB") if (ASSETS_DIR / "avatar_face.jpg").exists() else Image.open(default_bg).convert("RGB")
 
-    schedule = build_scene_schedule(TOPIC["script"], duration)
+    schedule = build_scene_schedule(TOPIC["script"], duration, available_keys=loaded_scenes.keys())
     keywords_set = TOPIC["keywords"]
     kinetic_chunks = build_kinetic_word_schedule(timed_subs, keywords_set)
 
@@ -286,17 +362,18 @@ def render_multi_scene_shorts(audio_path, duration, timed_subs, out_video_path, 
     white_flash = Image.new("RGB", (width, height), (255, 255, 255))
 
     mixed_audio = OUTPUT_DIR / f"{TOPIC['id']}_voice_mixed.mp3"
-    print("Mixing balanced thriller background score...")
-    bg_track = ASSETS_DIR / "comfortable_mystery_2.mp3"
+    bg_track = select_bg_music(TOPIC)
+    bg_vol = VIDEO_PRESET["bg_volume"]
+    print(f"Mixing cinematic background score: {bg_track.name if bg_track else 'synth fallback'} (vol={bg_vol})...")
     fade_out_start = max(1.0, duration - 2.0)
-    if bg_track.exists():
+    if bg_track and bg_track.exists():
         mix_cmd = [
             FFMPEG_BIN, "-y",
             "-i", str(audio_path),
             "-stream_loop", "-1",
             "-i", str(bg_track),
             "-filter_complex",
-            f"[0:a]volume=1.0[v]; [1:a]volume=0.11,afade=t=in:ss=0:d=0.5,afade=t=out:st={fade_out_start:.2f}:d=2[bg]; [v][bg]amix=inputs=2:duration=first:dropout_transition=2[aout]",
+            f"[0:a]acompressor=threshold=-18dB:ratio=2.5:attack=5:release=50,volume=1.08[v]; [1:a]highpass=f=90,lowpass=f=11000,volume={bg_vol},afade=t=in:ss=0:d=0.4,afade=t=out:st={fade_out_start:.2f}:d=2[bg]; [v][bg]amix=inputs=2:duration=first:dropout_transition=2[aout]",
             "-map", "[aout]",
             "-c:a", "libmp3lame",
             "-b:a", "192k",
@@ -466,6 +543,14 @@ def render_multi_scene_shorts(audio_path, duration, timed_subs, out_video_path, 
                     stroke_fill="black"
                 )
                 curr_x += e["width"] + 24
+
+        # 7. Sleek Retention Progress Bar at top edge
+        pb_h = VIDEO_PRESET["progress_bar_height"]
+        pb_w = int(width * min(1.0, max(0.0, t / max(0.1, duration))))
+        if pb_w > 0:
+            d_pb = ImageDraw.Draw(frame)
+            d_pb.rectangle([(0, 0), (width, pb_h)], fill=(20, 20, 20))
+            d_pb.rectangle([(0, 0), (pb_w, pb_h)], fill="#FFE600")
 
         pipe.stdin.write(frame.tobytes())
 
