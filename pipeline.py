@@ -328,44 +328,45 @@ def create_vignette_overlay(width, height):
         draw.ellipse([cx - r, cy - r, cx + r, cy + r], outline=(0, 0, 0, alpha), width=26)
     return vignette
 
-def get_scene_frame(scene_img, t_rel, dur, motion_type, target_w=1080, target_h=1920, shake=0, backdrop_img=None):
-    """Applies cubic-eased dynamic camera motion, with aspect-aware depth framing for wide landscape art."""
+def get_scene_frame(scene_img, t_rel, dur, motion_type, target_w=1080, target_h=1920, shake=0):
+    """Applies cubic-eased full-screen 9:16 camera motion with velocity cut-entry punch and wide-art sweep."""
     sw, sh = scene_img.size
     raw_p = max(0.0, min(1.0, t_rel / max(0.1, dur)))
     progress = raw_p * raw_p * (3.0 - 2.0 * raw_p)  # Smooth cubic ease-in-out
 
-    is_wide = backdrop_img is not None and (sw / max(1, sh)) > 1.25
-    frame_w, frame_h = (1000, 780) if is_wide else (target_w, target_h)
-
-    base_scale = max(frame_w / sw, frame_h / sh) * 1.15
+    base_scale = max(target_w / sw, target_h / sh) * 1.16
     nw, nh = int(sw * base_scale), int(sh * base_scale)
 
+    # Snappy 0.22s CapCut-style velocity zoom settle on every cut
+    cut_punch = 0.055 * ((1.0 - min(1.0, t_rel / 0.22)) ** 2) if t_rel < 0.22 else 0.0
+    wide_sweep = 180 if (sw / max(1, sh)) > 1.25 else 95
+
     if motion_type in ("fast_push", "push_in"):
-        zoom = 1.05 + 0.22 * progress
-        pan_x = int(25 * math.sin(progress * math.pi))
+        zoom = 1.05 + 0.22 * progress + cut_punch
+        pan_x = int(35 * math.sin(progress * math.pi))
         pan_y = int(18 * progress)
     elif motion_type in ("dramatic_pull", "zoom_out"):
-        zoom = 1.26 - 0.20 * progress
-        pan_x = int(20 * math.cos(progress * math.pi))
+        zoom = 1.26 - 0.20 * progress + cut_punch
+        pan_x = int(30 * math.cos(progress * math.pi))
         pan_y = int(-15 * progress)
     elif motion_type in ("whip_pan_left", "pan_left"):
-        zoom = 1.14
-        pan_x = int(95 - 190 * progress)
+        zoom = 1.14 + cut_punch
+        pan_x = int(wide_sweep - 2 * wide_sweep * progress)
         pan_y = int(14 * math.sin(progress * 2 * math.pi))
     elif motion_type in ("whip_pan_right", "pan_right"):
-        zoom = 1.14
-        pan_x = int(-95 + 190 * progress)
+        zoom = 1.14 + cut_punch
+        pan_x = int(-wide_sweep + 2 * wide_sweep * progress)
         pan_y = int(14 * math.cos(progress * 2 * math.pi))
     elif motion_type == "punch_zoom":
-        zoom = 1.10 + 0.16 * math.sin(min(1.0, raw_p * 3.5) * math.pi / 2)
-        pan_x = int(10 * math.sin(progress * 6))
+        zoom = 1.10 + 0.16 * math.sin(min(1.0, raw_p * 3.5) * math.pi / 2) + cut_punch
+        pan_x = int(15 * math.sin(progress * 6))
         pan_y = int(14 * progress)
     elif motion_type == "bounce_in":
-        zoom = 1.08 + 0.05 * math.sin(raw_p * 4 * math.pi)
+        zoom = 1.08 + 0.05 * math.sin(raw_p * 4 * math.pi) + cut_punch
         pan_x = int(15 * math.sin(raw_p * 3 * math.pi))
         pan_y = int(10 * math.cos(raw_p * 3 * math.pi))
     else:
-        zoom = 1.06 + 0.08 * progress
+        zoom = 1.06 + 0.08 * progress + cut_punch
         pan_x, pan_y = 0, 0
 
     if shake > 0:
@@ -375,19 +376,9 @@ def get_scene_frame(scene_img, t_rel, dur, motion_type, target_w=1080, target_h=
     zw, zh = int(nw * zoom), int(nh * zoom)
     scaled = scene_img.resize((zw, zh), Image.Resampling.BICUBIC)
 
-    crop_x = max(0, min(zw - frame_w, (zw - frame_w) // 2 + pan_x))
-    crop_y = max(0, min(zh - frame_h, (zh - frame_h) // 2 + pan_y))
-    fg = scaled.crop((crop_x, crop_y, crop_x + frame_w, crop_y + frame_h))
-
-    if is_wide:
-        canvas = backdrop_img.copy()
-        px = (target_w - frame_w) // 2
-        py = 330
-        d_c = ImageDraw.Draw(canvas)
-        d_c.rectangle([(px - 4, py - 4), (px + frame_w + 4, py + frame_h + 4)], outline=(255, 215, 0), width=4)
-        canvas.paste(fg, (px, py))
-        return canvas
-    return fg
+    crop_x = max(0, min(zw - target_w, (zw - target_w) // 2 + pan_x))
+    crop_y = max(0, min(zh - target_h, (zh - target_h) // 2 + pan_y))
+    return scaled.crop((crop_x, crop_y, crop_x + target_w, crop_y + target_h))
 
 def render_multi_scene_shorts(audio_path, duration, timed_subs, out_video_path, scene_assets=None):
     width, height = 1080, 1920
@@ -419,19 +410,20 @@ def render_multi_scene_shorts(audio_path, duration, timed_subs, out_video_path, 
     keywords_set = TOPIC["keywords"]
     kinetic_chunks = build_kinetic_word_schedule(timed_subs, keywords_set)
 
-    # Pre-compute blurred 9:16 backdrops for wide landscape paintings
-    loaded_backdrops = {}
-    for k, im in loaded_scenes.items():
-        if k != "avatar_face" and (im.size[0] / max(1, im.size[1])) > 1.25:
-            loaded_backdrops[k] = build_blurred_backdrop(im, width, height)
-
     font_main = ImageFont.truetype(FONT_PATH, 74)
     font_active = ImageFont.truetype(FONT_PATH, 84)
     font_badge = ImageFont.truetype(FONT_BADGE, 28)
     font_banner = ImageFont.truetype(FONT_BADGE, 38)
 
-    # Pre-render vignette, white flash, hook title banner, and outro CTA pill
+    # Pre-render vignette, subtitle contrast scrim, white flash, hook title banner, and outro CTA pill
     vignette_overlay = create_vignette_overlay(width, height)
+    sub_scrim = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+    scrim_draw = ImageDraw.Draw(sub_scrim)
+    scrim_cy = height // 2 + 165
+    for dy in range(-120, 121, 6):
+        alpha = int(115 * max(0.0, 1.0 - (abs(dy) / 120.0) ** 1.6))
+        scrim_draw.rectangle([(0, scrim_cy + dy), (width, scrim_cy + dy + 6)], fill=(0, 0, 0, alpha))
+
     white_flash = Image.new("RGB", (width, height), (255, 255, 255))
 
     hook_banner_ov = None
@@ -576,9 +568,8 @@ def render_multi_scene_shorts(audio_path, duration, timed_subs, out_video_path, 
             if 0.2 < t_rel < 1.4:
                 shake_amt = 12
 
-        # 1. Base frame render with cubic-eased motion & depth framing
-        cur_bd = loaded_backdrops.get(active_scene["scene_key"])
-        frame = get_scene_frame(cur_img, t_rel, dur, active_scene["motion"], width, height, shake=shake_amt, backdrop_img=cur_bd)
+        # 1. Full-screen 9:16 frame render with cubic easing & velocity cut punch
+        frame = get_scene_frame(cur_img, t_rel, dur, active_scene["motion"], width, height, shake=shake_amt)
 
         # 2. Flash cut on scene boundary (first 3 frames)
         if t_rel < 0.10:
@@ -590,12 +581,12 @@ def render_multi_scene_shorts(audio_path, duration, timed_subs, out_video_path, 
         if next_scene and time_to_end < crossfade_dur and time_to_end >= 0:
             alpha = (crossfade_dur - time_to_end) / crossfade_dur
             next_img = loaded_scenes.get(next_scene["scene_key"], fallback_scene)
-            next_bd = loaded_backdrops.get(next_scene["scene_key"])
-            next_frame = get_scene_frame(next_img, 0.0, next_scene["end"] - next_scene["start"], next_scene["motion"], width, height, backdrop_img=next_bd)
+            next_frame = get_scene_frame(next_img, 0.0, next_scene["end"] - next_scene["start"], next_scene["motion"], width, height)
             frame = Image.blend(frame, next_frame, alpha * 0.8)
 
-        # 4. Cinematic Vignette
+        # 4. Cinematic Vignette + Subtitle Contrast Scrim
         frame.paste(vignette_overlay, (0, 0), vignette_overlay)
+        frame.paste(sub_scrim, (0, 0), sub_scrim)
 
         # 4b. Viral Hook Title Banner (0.0s - 2.8s)
         if hook_banner_ov is not None and t < VIDEO_PRESET["hook_banner_sec"]:
@@ -624,6 +615,18 @@ def render_multi_scene_shorts(audio_path, duration, timed_subs, out_video_path, 
             
             d_frame = ImageDraw.Draw(frame)
             d_frame.text((bx + 18, by + 6), "DR. HOOT", font=font_badge, fill="#FFE600")
+
+            # Live animated gold speech waveform bars beside Dr. Hoot
+            wx_base = av_x + cur_size + 26
+            wy_mid = av_y + cur_size // 2
+            for bi in range(5):
+                bar_h = int(14 + 26 * abs(math.sin(t * 14.0 + bi * 1.1)))
+                bx1 = wx_base + bi * 14
+                d_frame.rounded_rectangle(
+                    [(bx1, wy_mid - bar_h // 2), (bx1 + 8, wy_mid + bar_h // 2)],
+                    radius=4,
+                    fill="#FFE600"
+                )
         else:
             frame.paste(cta_overlay, (0, 0), cta_overlay)
 
