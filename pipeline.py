@@ -16,6 +16,7 @@ import shutil
 import random
 import asyncio
 import subprocess
+import re
 import hashlib
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
@@ -72,8 +73,43 @@ VIDEO_PRESET = {
         "comfortable_mystery_2.mp3",
     ],
     "bg_volume": 0.13,
+    "sfx_boom_volume": 0.30,
+    "sfx_whoosh_volume": 0.18,
+    "hook_banner_sec": 2.8,
     "progress_bar_height": 7,
 }
+
+def clean_banner_text(title: str) -> str:
+    """Strips hashtags and non-ASCII emojis so Linux/macOS fonts render crisp text with no missing glyphs."""
+    t = re.sub(r"#\w+", "", title or "")
+    t = t.encode("ascii", "ignore").decode("ascii")
+    return re.sub(r"\s+", " ", t).strip(" -—:")
+
+def wrap_text_lines(draw: ImageDraw.ImageDraw, text: str, font: ImageFont.FreeTypeFont, max_width: int) -> list[str]:
+    """Wraps text into balanced lines fitting within max_width."""
+    words = text.split()
+    lines, cur = [], []
+    for w in words:
+        trial = " ".join(cur + [w])
+        bbox = draw.textbbox((0, 0), trial, font=font)
+        if bbox[2] - bbox[0] <= max_width or not cur:
+            cur.append(w)
+        else:
+            lines.append(" ".join(cur))
+            cur = [w]
+    if cur:
+        lines.append(" ".join(cur))
+    return lines[:2]
+
+def build_blurred_backdrop(img: Image.Image, target_w=1080, target_h=1920) -> Image.Image:
+    """Creates a dark blurred 9:16 ambient backdrop for wide landscape paintings."""
+    sw, sh = img.size
+    scale = max(target_w / sw, target_h / sh)
+    bg = img.resize((int(sw * scale), int(sh * scale)), Image.Resampling.BILINEAR)
+    cx, cy = (bg.width - target_w) // 2, (bg.height - target_h) // 2
+    bg = bg.crop((cx, cy, cx + target_w, cy + target_h))
+    bg = bg.filter(ImageFilter.GaussianBlur(radius=22))
+    return ImageEnhance.Brightness(bg).enhance(0.42)
 
 def select_bg_music(topic: dict) -> Path | None:
     """Selects a different background score every video by rotating through the pool without repeating the last used track."""
@@ -292,37 +328,42 @@ def create_vignette_overlay(width, height):
         draw.ellipse([cx - r, cy - r, cx + r, cy + r], outline=(0, 0, 0, alpha), width=26)
     return vignette
 
-def get_scene_frame(scene_img, t_rel, dur, motion_type, target_w=1080, target_h=1920, shake=0):
-    """Applies dynamic high-energy camera motion to the scene image."""
+def get_scene_frame(scene_img, t_rel, dur, motion_type, target_w=1080, target_h=1920, shake=0, backdrop_img=None):
+    """Applies cubic-eased dynamic camera motion, with aspect-aware depth framing for wide landscape art."""
     sw, sh = scene_img.size
-    base_scale = max(target_w / sw, target_h / sh) * 1.15
+    raw_p = max(0.0, min(1.0, t_rel / max(0.1, dur)))
+    progress = raw_p * raw_p * (3.0 - 2.0 * raw_p)  # Smooth cubic ease-in-out
+
+    is_wide = backdrop_img is not None and (sw / max(1, sh)) > 1.25
+    frame_w, frame_h = (1000, 780) if is_wide else (target_w, target_h)
+
+    base_scale = max(frame_w / sw, frame_h / sh) * 1.15
     nw, nh = int(sw * base_scale), int(sh * base_scale)
-    progress = max(0.0, min(1.0, t_rel / max(0.1, dur)))
 
     if motion_type in ("fast_push", "push_in"):
-        zoom = 1.05 + 0.24 * (progress ** 0.8)
+        zoom = 1.05 + 0.22 * progress
         pan_x = int(25 * math.sin(progress * math.pi))
-        pan_y = int(20 * progress)
+        pan_y = int(18 * progress)
     elif motion_type in ("dramatic_pull", "zoom_out"):
-        zoom = 1.28 - 0.22 * (progress ** 0.8)
+        zoom = 1.26 - 0.20 * progress
         pan_x = int(20 * math.cos(progress * math.pi))
         pan_y = int(-15 * progress)
     elif motion_type in ("whip_pan_left", "pan_left"):
         zoom = 1.14
-        pan_x = int(100 - 200 * progress)
-        pan_y = int(15 * math.sin(progress * 2 * math.pi))
+        pan_x = int(95 - 190 * progress)
+        pan_y = int(14 * math.sin(progress * 2 * math.pi))
     elif motion_type in ("whip_pan_right", "pan_right"):
         zoom = 1.14
-        pan_x = int(-100 + 200 * progress)
-        pan_y = int(15 * math.cos(progress * 2 * math.pi))
+        pan_x = int(-95 + 190 * progress)
+        pan_y = int(14 * math.cos(progress * 2 * math.pi))
     elif motion_type == "punch_zoom":
-        zoom = 1.10 + 0.16 * math.sin(min(1.0, progress * 3.5) * math.pi / 2)
+        zoom = 1.10 + 0.16 * math.sin(min(1.0, raw_p * 3.5) * math.pi / 2)
         pan_x = int(10 * math.sin(progress * 6))
-        pan_y = int(15 * progress)
+        pan_y = int(14 * progress)
     elif motion_type == "bounce_in":
-        zoom = 1.08 + 0.05 * math.sin(progress * 4 * math.pi)
-        pan_x = int(15 * math.sin(progress * 3 * math.pi))
-        pan_y = int(10 * math.cos(progress * 3 * math.pi))
+        zoom = 1.08 + 0.05 * math.sin(raw_p * 4 * math.pi)
+        pan_x = int(15 * math.sin(raw_p * 3 * math.pi))
+        pan_y = int(10 * math.cos(raw_p * 3 * math.pi))
     else:
         zoom = 1.06 + 0.08 * progress
         pan_x, pan_y = 0, 0
@@ -334,9 +375,19 @@ def get_scene_frame(scene_img, t_rel, dur, motion_type, target_w=1080, target_h=
     zw, zh = int(nw * zoom), int(nh * zoom)
     scaled = scene_img.resize((zw, zh), Image.Resampling.BICUBIC)
 
-    crop_x = max(0, min(zw - target_w, (zw - target_w) // 2 + pan_x))
-    crop_y = max(0, min(zh - target_h, (zh - target_h) // 2 + pan_y))
-    return scaled.crop((crop_x, crop_y, crop_x + target_w, crop_y + target_h))
+    crop_x = max(0, min(zw - frame_w, (zw - frame_w) // 2 + pan_x))
+    crop_y = max(0, min(zh - frame_h, (zh - frame_h) // 2 + pan_y))
+    fg = scaled.crop((crop_x, crop_y, crop_x + frame_w, crop_y + frame_h))
+
+    if is_wide:
+        canvas = backdrop_img.copy()
+        px = (target_w - frame_w) // 2
+        py = 330
+        d_c = ImageDraw.Draw(canvas)
+        d_c.rectangle([(px - 4, py - 4), (px + frame_w + 4, py + frame_h + 4)], outline=(255, 215, 0), width=4)
+        canvas.paste(fg, (px, py))
+        return canvas
+    return fg
 
 def render_multi_scene_shorts(audio_path, duration, timed_subs, out_video_path, scene_assets=None):
     width, height = 1080, 1920
@@ -368,27 +419,93 @@ def render_multi_scene_shorts(audio_path, duration, timed_subs, out_video_path, 
     keywords_set = TOPIC["keywords"]
     kinetic_chunks = build_kinetic_word_schedule(timed_subs, keywords_set)
 
+    # Pre-compute blurred 9:16 backdrops for wide landscape paintings
+    loaded_backdrops = {}
+    for k, im in loaded_scenes.items():
+        if k != "avatar_face" and (im.size[0] / max(1, im.size[1])) > 1.25:
+            loaded_backdrops[k] = build_blurred_backdrop(im, width, height)
+
     font_main = ImageFont.truetype(FONT_PATH, 74)
     font_active = ImageFont.truetype(FONT_PATH, 84)
     font_badge = ImageFont.truetype(FONT_BADGE, 28)
+    font_banner = ImageFont.truetype(FONT_BADGE, 38)
 
-    # Pre-render vignette & white flash
+    # Pre-render vignette, white flash, hook title banner, and outro CTA pill
     vignette_overlay = create_vignette_overlay(width, height)
     white_flash = Image.new("RGB", (width, height), (255, 255, 255))
+
+    hook_banner_ov = None
+    banner_title = clean_banner_text(TOPIC.get("title", ""))
+    if banner_title:
+        hook_banner_ov = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+        hb_draw = ImageDraw.Draw(hook_banner_ov)
+        lines = wrap_text_lines(hb_draw, banner_title.upper(), font_banner, 860)
+        box_h = 40 + len(lines) * 48
+        box_y = 145
+        hb_draw.rounded_rectangle(
+            [(70, box_y), (width - 70, box_y + box_h)],
+            radius=22,
+            fill=(10, 10, 14, 215),
+            outline=(255, 215, 0, 235),
+            width=3,
+        )
+        for li, line_txt in enumerate(lines):
+            lb = hb_draw.textbbox((0, 0), line_txt, font=font_banner)
+            lw = lb[2] - lb[0]
+            hb_draw.text(((width - lw) // 2, box_y + 20 + li * 48), line_txt, font=font_banner, fill="#FFE600")
+
+    cta_overlay = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+    cta_draw = ImageDraw.Draw(cta_overlay)
+    cta_txt = "COMMENT YOUR ANSWER BELOW!"
+    cb = cta_draw.textbbox((0, 0), cta_txt, font=font_badge)
+    cw = cb[2] - cb[0]
+    cx1 = (width - (cw + 64)) // 2
+    cy1 = height - 470
+    cta_draw.rounded_rectangle(
+        [(cx1, cy1), (cx1 + cw + 64, cy1 + 62)],
+        radius=20,
+        fill=(15, 15, 20, 225),
+        outline=(255, 215, 0, 240),
+        width=3,
+    )
+    cta_draw.text((cx1 + 32, cy1 + 14), cta_txt, font=font_badge, fill="#FFE600")
 
     mixed_audio = OUTPUT_DIR / f"{TOPIC['id']}_voice_mixed.mp3"
     bg_track = select_bg_music(TOPIC)
     bg_vol = VIDEO_PRESET["bg_volume"]
-    print(f"Mixing cinematic background score: {bg_track.name if bg_track else 'synth fallback'} (vol={bg_vol})...")
+    sfx_boom = ASSETS_DIR / "sfx_boom.wav"
+    sfx_whoosh = ASSETS_DIR / "sfx_whoosh.wav"
+    print(f"Mixing cinematic background score: {bg_track.name if bg_track else 'synth fallback'} (vol={bg_vol}) + SFX...")
     fade_out_start = max(1.0, duration - 2.0)
     if bg_track and bg_track.exists():
+        cmd_inputs = ["-i", str(audio_path), "-stream_loop", "-1", "-i", str(bg_track)]
+        filters = [
+            "[0:a]acompressor=threshold=-18dB:ratio=2.5:attack=5:release=50,volume=1.08[v]",
+            f"[1:a]highpass=f=90,lowpass=f=11000,volume={bg_vol},afade=t=in:ss=0:d=0.4,afade=t=out:st={fade_out_start:.2f}:d=2[bg]",
+        ]
+        mix_labels = ["[v]", "[bg]"]
+        in_idx = 2
+
+        if sfx_boom.exists():
+            cmd_inputs.extend(["-i", str(sfx_boom)])
+            filters.append(f"[{in_idx}:a]adelay=30|30,volume={VIDEO_PRESET['sfx_boom_volume']}[boom]")
+            mix_labels.append("[boom]")
+            in_idx += 1
+
+        cut_times_ms = [int(s["start"] * 1000) for s in schedule[1:] if "_b" not in s["scene_key"] and s["start"] > 0.8][:8]
+        if sfx_whoosh.exists() and cut_times_ms:
+            cmd_inputs.extend(["-i", str(sfx_whoosh)])
+            split_labels = [f"[w{i}]" for i in range(len(cut_times_ms))]
+            filters.append(f"[{in_idx}:a]volume={VIDEO_PRESET['sfx_whoosh_volume']},asplit={len(cut_times_ms)}{''.join(split_labels)}")
+            for i, ms in enumerate(cut_times_ms):
+                filters.append(f"[w{i}]adelay={ms}|{ms}[wd{i}]")
+                mix_labels.append(f"[wd{i}]")
+
+        filter_complex = "; ".join(filters) + f"; {''.join(mix_labels)}amix=inputs={len(mix_labels)}:duration=first:normalize=0[aout]"
         mix_cmd = [
             FFMPEG_BIN, "-y",
-            "-i", str(audio_path),
-            "-stream_loop", "-1",
-            "-i", str(bg_track),
-            "-filter_complex",
-            f"[0:a]acompressor=threshold=-18dB:ratio=2.5:attack=5:release=50,volume=1.08[v]; [1:a]highpass=f=90,lowpass=f=11000,volume={bg_vol},afade=t=in:ss=0:d=0.4,afade=t=out:st={fade_out_start:.2f}:d=2[bg]; [v][bg]amix=inputs=2:duration=first:dropout_transition=2[aout]",
+            *cmd_inputs,
+            "-filter_complex", filter_complex,
             "-map", "[aout]",
             "-c:a", "libmp3lame",
             "-b:a", "192k",
@@ -459,8 +576,9 @@ def render_multi_scene_shorts(audio_path, duration, timed_subs, out_video_path, 
             if 0.2 < t_rel < 1.4:
                 shake_amt = 12
 
-        # 1. Base frame render with motion
-        frame = get_scene_frame(cur_img, t_rel, dur, active_scene["motion"], width, height, shake=shake_amt)
+        # 1. Base frame render with cubic-eased motion & depth framing
+        cur_bd = loaded_backdrops.get(active_scene["scene_key"])
+        frame = get_scene_frame(cur_img, t_rel, dur, active_scene["motion"], width, height, shake=shake_amt, backdrop_img=cur_bd)
 
         # 2. Flash cut on scene boundary (first 3 frames)
         if t_rel < 0.10:
@@ -472,11 +590,16 @@ def render_multi_scene_shorts(audio_path, duration, timed_subs, out_video_path, 
         if next_scene and time_to_end < crossfade_dur and time_to_end >= 0:
             alpha = (crossfade_dur - time_to_end) / crossfade_dur
             next_img = loaded_scenes.get(next_scene["scene_key"], fallback_scene)
-            next_frame = get_scene_frame(next_img, 0.0, next_scene["end"] - next_scene["start"], next_scene["motion"], width, height)
+            next_bd = loaded_backdrops.get(next_scene["scene_key"])
+            next_frame = get_scene_frame(next_img, 0.0, next_scene["end"] - next_scene["start"], next_scene["motion"], width, height, backdrop_img=next_bd)
             frame = Image.blend(frame, next_frame, alpha * 0.8)
 
         # 4. Cinematic Vignette
         frame.paste(vignette_overlay, (0, 0), vignette_overlay)
+
+        # 4b. Viral Hook Title Banner (0.0s - 2.8s)
+        if hook_banner_ov is not None and t < VIDEO_PRESET["hook_banner_sec"]:
+            frame.paste(hook_banner_ov, (0, 0), hook_banner_ov)
 
         # 5. Animated Narrator Bubble (PiP) on B-roll scenes
         is_outro = active_scene["scene_key"] in ["shot_14", "outro", "scene_dr_hoot_pointing"]
@@ -501,6 +624,8 @@ def render_multi_scene_shorts(audio_path, duration, timed_subs, out_video_path, 
             
             d_frame = ImageDraw.Draw(frame)
             d_frame.text((bx + 18, by + 6), "DR. HOOT", font=font_badge, fill="#FFE600")
+        else:
+            frame.paste(cta_overlay, (0, 0), cta_overlay)
 
         # 6. Responsive Center-Screen Kinetic Subtitles (MrBeast Style)
         # Find current 2-word chunk
