@@ -45,6 +45,29 @@ def main():
     topics = json.loads(TOPICS_FILE.read_text(encoding="utf-8"))
     registry = auto_uploader.load_registry()
 
+    # 18-hour cooldown guard to prevent same-day double uploads (e.g. manual + delayed cron)
+    if os.getenv("FORCE_UPLOAD", "").lower() != "true" and registry:
+        latest_ts = None
+        for entry in registry.values():
+            ts_str = entry.get("uploaded_at") if isinstance(entry, dict) else None
+            if ts_str:
+                try:
+                    dt = datetime.fromisoformat(ts_str.replace("Z", "+00:00"))
+                    if dt.tzinfo is None:
+                        dt = dt.replace(tzinfo=timezone.utc)
+                    if latest_ts is None or dt > latest_ts:
+                        latest_ts = dt
+                except ValueError:
+                    pass
+        if latest_ts is not None:
+            hours_since = (datetime.now(timezone.utc) - latest_ts).total_seconds() / 3600.0
+            if hours_since < 18.0:
+                log_event(
+                    f"Skipping upload: last Short was uploaded {hours_since:.1f}h ago (< 18.0h cooldown). "
+                    "Set FORCE_UPLOAD=true to override."
+                )
+                sys.exit(0)
+
     # Find first unuploaded topic
     chosen_topic = None
     for t in topics:
