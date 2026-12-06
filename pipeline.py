@@ -76,7 +76,7 @@ VIDEO_PRESET = {
 }
 
 def select_bg_music(topic: dict) -> Path | None:
-    """Selects a fitting background score for the topic from the curated pool."""
+    """Selects a different background score every video by rotating through the pool without repeating the last used track."""
     explicit = topic.get("bg_music")
     if explicit:
         p = ASSETS_DIR / explicit
@@ -87,7 +87,22 @@ def select_bg_music(topic: dict) -> Path | None:
     if not available:
         return None
 
-    # Deterministic per-topic selection so consecutive videos vary automatically
+    # Rotate sequentially based on uploaded_registry.json so consecutive videos never repeat the same track
+    registry_path = FINAL_DIR / "uploaded_registry.json"
+    if registry_path.exists():
+        try:
+            reg = json.loads(registry_path.read_text(encoding="utf-8"))
+            if isinstance(reg, dict) and reg:
+                last_entry = list(reg.values())[-1]
+                last_track = last_entry.get("bg_music") if isinstance(last_entry, dict) else None
+                names = [p.name for p in available]
+                if last_track in names:
+                    next_idx = (names.index(last_track) + 1) % len(available)
+                    return available[next_idx]
+                return available[len(reg) % len(available)]
+        except Exception:
+            pass
+
     tid = topic.get("id", "default")
     digest = int(hashlib.md5(tid.encode("utf-8")).hexdigest(), 16)
     return available[digest % len(available)]

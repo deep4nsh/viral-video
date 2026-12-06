@@ -109,11 +109,13 @@ def main():
     video_id, video_url = auto_uploader.upload_video(youtube, out_video, meta)
 
     # 5. Record to Registry
+    bg_used = pipeline.select_bg_music(chosen_topic)
     registry[out_video.name] = {
         "youtube_id": video_id,
         "url": video_url,
         "uploaded_at": datetime.now(timezone.utc).isoformat(),
-        "title": chosen_topic["title"]
+        "title": chosen_topic["title"],
+        "bg_music": bg_used.name if bg_used else "synth"
     }
     auto_uploader.save_registry(registry)
     log_event(f"Cleaning up local video file and temp assets for {out_video.name}...")
