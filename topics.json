@@ -1,2903 +1,2011 @@
 [
   {
-    "id": "roman_ocean_war",
-    "title": "The Roman Emperor Who Declared War on the Ocean 🌊 #shorts",
-    "hook": "You probably think the craziest Roman emperor was Nero, but Emperor Caligula once ordered his entire army to attack the ocean.",
+    "id": "mansa_musa_gold",
+    "title": "The Man Who Crashed Egypt's Economy With Gold 💰 #shorts",
+    "hook": "In 1324, one African king was so absurdly rich that his vacation accidentally crashed Egypt's gold market for twelve years!",
     "script": [
       [
-        "You probably think the craziest Roman emperor was Nero, but Emperor Caligula once ordered his entire army to attack the ocean.",
-        6.8,
+        "In 1324, one African king was so absurdly rich that his vacation accidentally crashed Egypt's gold market for twelve years!",
+        6.0,
         "hook",
         "push_in"
       ],
       [
-        "In 40 AD, Caligula marched hundreds of thousands of elite Roman legionaries all the way to the beaches of France to conquer Britain.",
-        6.9,
+        "Mansa Musa ruled the Mali Empire, sitting on half the Old World's gold and salt.",
+        5.2,
         "scene_1",
         "zoom_out"
       ],
       [
-        "When his troops became terrified of crossing the stormy English Channel, Caligula had a total meltdown.",
-        5.5,
-        "scene_2",
-        "push_in"
-      ],
-      [
-        "Instead of retreating, he ordered his soldiers to draw their swords and furiously stab the waves.",
+        "On his pilgrimage to Mecca, he brought sixty thousand soldiers and eighty camels carrying pure gold dust.",
         5.8,
-        "scene_3",
-        "pan_left"
-      ],
-      [
-        "Then, he ordered them to collect seashells in their helmets as quote, spoils of war stolen from the god Neptune.",
-        6.8,
-        "scene_4",
+        "scene_2",
         "pan_right"
       ],
       [
-        "He marched his soldiers back to Rome, parading buckets of seashells as proof of his glorious victory over the ocean.",
-        6.6,
-        "scene_5",
+        "Everywhere he stopped in Cairo, he handed out so much free gold to strangers that gold lost its value.",
+        5.8,
+        "scene_3",
+        "push_in"
+      ],
+      [
+        "Realizing he broke their economy, he had to borrow back his own gold at huge interest just to fix prices!",
+        5.8,
+        "scene_4",
         "punch_zoom"
       ],
       [
-        "Subscribe to Dr. Hoot for more unbelievable history secrets they never taught you.",
-        4.2,
+        "What would you buy with infinite gold? Tell Dr. Hoot below!",
+        3.6,
         "outro",
         "bounce_in"
       ]
     ],
     "scene_queries": {
-      "hook": "Caligula bust Roman Emperor",
-      "scene_1": "Roman legionaries marching painting",
-      "scene_2": "Stormy sea English channel painting",
-      "scene_3": "Ancient Roman naval battle painting",
-      "scene_4": "Neptune Roman mosaic seashells",
-      "scene_5": "Roman triumph procession painting",
+      "hook": "Mansa Musa Catalan Atlas painting",
+      "scene_1": "Mali Empire gold mines Africa",
+      "scene_2": "Camel caravan Sahara desert",
+      "scene_3": "Medieval Cairo Egypt engraving",
+      "scene_4": "Ancient gold coins treasure",
       "outro": "dr_hoot_pointing"
     },
     "keywords": [
-      "NERO",
-      "CALIGULA",
-      "OCEAN",
-      "LEGIONARIES",
-      "BRITAIN",
-      "MELTDOWN",
-      "SEASHELLS",
-      "NEPTUNE",
-      "VICTORY",
-      "SUBSCRIBE",
-      "100%",
-      "SECRET"
-    ],
-    "tags": [
-      "#shorts",
-      "#history",
-      "#rome",
-      "#facts",
-      "#caligula",
-      "#weirdhistory",
-      "#didyouknow"
-    ]
-  },
-  {
-    "id": "pirate_eyepatch",
-    "title": "The Real Reason Pirates Wore Eye Patches 🏴‍☠️ #shorts",
-    "hook": "99% of people believe pirates wore eye patches because they lost an eye in battle. That is 100% false.",
-    "script": [
-      [
-        "99% of people believe pirates wore eye patches because they lost an eye in battle. That is 100% false.",
-        6.2,
-        "hook",
-        "push_in"
-      ],
-      [
-        "The truth is actually a genius military biological hack for human night vision.",
-        5.5,
-        "scene_1",
-        "pan_right"
-      ],
-      [
-        "It takes the human eye up to 25 minutes to fully adapt to pitch-black darkness when walking into a dark room.",
-        6.5,
-        "scene_2",
-        "zoom_out"
-      ],
-      [
-        "Pirate battles moved constantly between the blinding sunlight on the ship deck and the pitch-black cargo hold below.",
-        6.4,
-        "scene_3",
-        "pan_left"
-      ],
-      [
-        "By keeping one eye covered in darkness 24/7, a pirate could run below deck, switch the patch, and instantly see in the dark with zero delay.",
-        7.5,
-        "scene_4",
-        "push_in"
-      ],
-      [
-        "While the enemy was blinded by the darkness, the pirate had immediate night vision ready for combat.",
-        5.8,
-        "scene_5",
-        "punch_zoom"
-      ],
-      [
-        "Subscribe to Dr. Hoot for more mind-blowing historical truths they never taught you.",
-        4.3,
-        "outro",
-        "bounce_in"
-      ]
-    ],
-    "scene_queries": {
-      "hook": "Blackbeard the Pirate painting",
-      "scene_1": "Human eye iris night vision diagram",
-      "scene_2": "Dark candlelit vintage room painting",
-      "scene_3": "Pirate ship deck boarding battle painting",
-      "scene_4": "Old wooden sailing ship cargo hold interior",
-      "scene_5": "Naval combat cutlass sword fight",
-      "outro": "dr_hoot_pointing"
-    },
-    "keywords": [
-      "99%",
-      "PIRATES",
-      "EYE",
-      "PATCHES",
-      "FALSE",
-      "MILITARY",
-      "BIOLOGICAL",
-      "NIGHT",
-      "VISION",
-      "COMBAT",
-      "SUBSCRIBE"
-    ],
-    "tags": [
-      "#shorts",
-      "#history",
-      "#pirates",
-      "#facts",
-      "#didyouknow",
-      "#sciencefacts",
-      "#mindblown"
-    ]
-  },
-  {
-    "id": "year_without_summer",
-    "title": "The Year Summer Never Happened ❄️ #shorts",
-    "hook": "In 1816, summer never arrived on Earth. In the middle of July, snow fell across America and Europe.",
-    "script": [
-      [
-        "In 1816, summer never arrived on Earth. In the middle of July, snow fell across America and Europe.",
-        6.2,
-        "hook",
-        "push_in"
-      ],
-      [
-        "Rivers froze solid in August, global crops failed completely, and temperatures plummeted worldwide.",
-        5.8,
-        "scene_1",
-        "pan_right"
-      ],
-      [
-        "People thought the apocalypse had arrived. But the real culprit was 10,000 miles away.",
-        5.5,
-        "scene_2",
-        "zoom_out"
-      ],
-      [
-        "Mount Tambora in Indonesia had erupted in the largest volcanic explosion in recorded human history.",
-        6.2,
-        "scene_3",
-        "push_in"
-      ],
-      [
-        "Over 100 million tons of sulfur dust blasted into the stratosphere, blocking out the sun and chilling the entire planet for a full year.",
-        7.2,
-        "scene_4",
-        "pan_left"
-      ],
-      [
-        "It was so freezing that Mary Shelley was trapped inside her room by cold rainstorms, where she invented Frankenstein out of sheer boredom.",
-        7.5,
-        "scene_5",
-        "punch_zoom"
-      ],
-      [
-        "Subscribe to Dr. Hoot for more insane historical events that actually happened.",
-        4.2,
-        "outro",
-        "bounce_in"
-      ]
-    ],
-    "scene_queries": {
-      "hook": "Year Without a Summer 1816",
-      "scene_1": "Winter Landscape with Skaters",
-      "scene_2": "Pandemonium John Martin",
-      "scene_3": "Mount Tambora",
-      "scene_4": "Sunset painting",
-      "scene_5": "Mary Shelley",
-      "outro": "dr_hoot_pointing"
-    },
-    "keywords": [
-      "1816",
-      "SUMMER",
-      "SNOW",
-      "RIVERS",
-      "APOCALYPSE",
-      "TAMBORA",
-      "VOLCANIC",
-      "EXPLOSION",
-      "STRATOSPHERE",
-      "FRANKENSTEIN",
-      "SUBSCRIBE"
-    ],
-    "tags": [
-      "#shorts",
-      "#history",
-      "#volcano",
-      "#science",
-      "#facts",
-      "#weirdhistory",
-      "#didyouknow"
-    ]
-  },
-  {
-    "id": "napoleon_rabbits",
-    "title": "The Time Napoleon Was Defeated by Bunnies 🐰 #shorts",
-    "hook": "Napoleon conquered most of Europe and defeated mighty empires, but he was once completely overwhelmed by 3,000 bunnies.",
-    "script": [
-      [
-        "Napoleon conquered most of Europe and defeated mighty empires,",
-        4.2,
-        "shot_1",
-        "fast_push"
-      ],
-      [
-        "but he was once completely overwhelmed by 3,000 bunnies.",
-        3.5,
-        "shot_3",
-        "punch_zoom"
-      ],
-      [
-        "In 1807, after signing a major peace treaty,",
-        3.5,
-        "shot_4",
-        "dramatic_pull"
-      ],
-      [
-        "Napoleon wanted to celebrate with a royal rabbit hunt.",
-        3.0,
-        "shot_5",
-        "whip_pan_right"
-      ],
-      [
-        "His chief of staff went out and bought thousands of tame rabbits",
-        3.6,
-        "shot_6",
-        "fast_push"
-      ],
-      [
-        "from local farmers to release in the park.",
-        3.0,
-        "shot_7",
-        "whip_pan_left"
-      ],
-      [
-        "When the cages opened, the rabbits did not run away in fear.",
-        3.7,
-        "shot_8",
-        "dramatic_pull"
-      ],
-      [
-        "Because they were tame farm bunnies, they thought Napoleon was bringing them food.",
-        4.2,
-        "shot_9",
-        "punch_zoom"
-      ],
-      [
-        "Thousands of rabbits charged directly at Napoleon like a furry swarm,",
-        3.6,
-        "shot_10",
-        "fast_push"
-      ],
-      [
-        "swarming his boots and climbing up his military coat.",
-        3.5,
-        "shot_11",
-        "whip_pan_left"
-      ],
-      [
-        "The military genius of Europe literally had to flee to his carriage",
-        3.8,
-        "shot_12",
-        "whip_pan_right"
-      ],
-      [
-        "and order his coachman to whip the horses to escape the bunny assault.",
-        4.0,
-        "shot_13",
-        "punch_zoom"
-      ],
-      [
-        "Subscribe to Dr. Hoot for more hilarious historical secrets they never taught you.",
-        4.2,
-        "shot_14",
-        "bounce_in"
-      ]
-    ],
-    "scene_queries": {
-      "shot_1": "Napoleon in coronation robes",
-      "shot_2": "Battle of Austerlitz",
-      "shot_3": "Domestic rabbit",
-      "shot_4": "Treaties of Tilsit",
-      "shot_5": "Fox hunting painting",
-      "shot_6": "Rabbit hutch",
-      "shot_7": "Palace of Versailles gardens",
-      "shot_8": "Cottontail rabbit",
-      "shot_9": "Rabbit eating carrot",
-      "shot_10": "Wild rabbit running",
-      "shot_11": "Napoleon Bonaparte portrait",
-      "shot_12": "Napoleon retreat",
-      "shot_13": "Stagecoach galloping horses",
-      "shot_14": "dr_hoot_pointing"
-    },
-    "keywords": [
-      "NAPOLEON",
-      "BUNNIES",
-      "EMPIRES",
-      "1807",
-      "RABBITS",
-      "CHARGED",
-      "SWARM",
-      "FLEE",
-      "HORSES",
-      "SUBSCRIBE",
-      "100%"
-    ],
-    "tags": [
-      "#shorts",
-      "#history",
-      "#napoleon",
-      "#facts",
-      "#funnyhistory",
-      "#weirdhistory",
-      "#didyouknow"
-    ]
-  },
-  {
-    "id": "cleopatra_pyramids",
-    "title": "The Cleopatra Timeline Mind Trick ⏳ #shorts",
-    "hook": "You probably think Cleopatra lived closer in time to the building of the Great Pyramids than to the moon landing. That is completely wrong.",
-    "script": [
-      [
-        "You probably think Cleopatra lived closer in time",
-        3.8,
-        "shot_1",
-        "fast_push"
-      ],
-      [
-        "to the building of the Great Pyramids than to the moon landing.",
-        3.4,
-        "shot_2",
-        "whip_pan_left"
-      ],
-      [
-        "That is completely wrong.",
-        2.2,
-        "shot_3",
-        "punch_zoom"
-      ],
-      [
-        "The Great Pyramid of Giza was built around 2500 BC,",
-        3.8,
-        "shot_4",
-        "dramatic_pull"
-      ],
-      [
-        "at the very dawn of Egyptian civilization.",
-        3.2,
-        "shot_5",
-        "fast_push"
-      ],
-      [
-        "Cleopatra ruled Egypt around 30 BC,",
-        3.5,
-        "shot_6",
-        "whip_pan_right"
-      ],
-      [
-        "over 2,400 years later.",
-        3.0,
-        "shot_7",
-        "dramatic_pull"
-      ],
-      [
-        "The 1969 Apollo moon landing",
-        3.2,
-        "shot_8",
-        "fast_push"
-      ],
-      [
-        "occurred roughly 2,000 years after Cleopatra reign.",
-        3.5,
-        "shot_9",
-        "punch_zoom"
-      ],
-      [
-        "That means Cleopatra was born closer to the invention of the iPhone,",
-        3.8,
-        "shot_10",
-        "fast_push"
-      ],
-      [
-        "Pizza Hut, and space travel",
-        3.2,
-        "shot_11",
-        "whip_pan_left"
-      ],
-      [
-        "than she was to the building of the Pyramids.",
-        3.6,
-        "shot_12",
-        "whip_pan_right"
-      ],
-      [
-        "Ancient Egypt was already ancient history even to the people living in Ancient Egypt.",
-        4.5,
-        "shot_13",
-        "punch_zoom"
-      ],
-      [
-        "Subscribe to Dr. Hoot for more mind-bending timeline paradoxes that will break your brain.",
-        4.2,
-        "shot_14",
-        "bounce_in"
-      ]
-    ],
-    "scene_queries": {
-      "shot_1": "The Banquet of Cleopatra",
-      "shot_2": "Great Pyramid of Giza",
-      "shot_3": "Apollo 11",
-      "shot_4": "Great Sphinx of Giza",
-      "shot_5": "Ancient Egyptian hieroglyphs",
-      "shot_6": "Cleopatra VII",
-      "shot_7": "Karnak temple",
-      "shot_8": "Saturn V",
-      "shot_9": "Apollo Lunar Module",
-      "shot_10": "Smartphone",
-      "shot_11": "Times Square New York",
-      "shot_12": "Giza Necropolis",
-      "shot_13": "Valley of the Kings",
-      "shot_14": "dr_hoot_pointing"
-    },
-    "keywords": [
-      "CLEOPATRA",
-      "PYRAMIDS",
-      "MOON",
-      "LANDING",
-      "2500",
-      "BC",
+      "1324",
+      "MANSA MUSA",
+      "GOLD",
+      "MALI",
       "EGYPT",
-      "IPHONE",
-      "ANCIENT",
-      "PARADOXES",
-      "SUBSCRIBE",
-      "WRONG",
-      "2400",
-      "2000"
+      "ECONOMY"
     ],
     "tags": [
       "#shorts",
       "#history",
-      "#cleopatra",
-      "#timeline",
-      "#mindblown",
-      "#facts",
-      "#egypt"
+      "#mansamusa",
+      "#africa",
+      "#wealth",
+      "#facts"
     ]
   },
   {
-    "id": "dancing_plague_1518",
-    "title": "The Town That Danced Itself to Death 💃 #shorts",
-    "hook": "In July 1518, a woman stepped into the street in Strasbourg and started dancing frantically. She could not stop.",
+    "id": "eiffel_tower_sold_twice",
+    "title": "The Con Artist Who Sold the Eiffel Tower Twice 🗼 #shorts",
+    "hook": "In 1925, a smooth-talking con artist convinced scrap metal dealers that France was secretly tearing down the Eiffel Tower!",
     "script": [
       [
-        "In July 1518, a woman stepped into a street in Strasbourg",
-        3.4,
-        "shot_1",
-        "fast_push"
-      ],
-      [
-        "and began dancing uncontrollably without music. She could not stop.",
-        3.2,
-        "shot_2",
-        "punch_zoom"
-      ],
-      [
-        "Within one week, thirty-four people joined her in the streets,",
-        3.2,
-        "shot_3",
-        "whip_pan_left"
-      ],
-      [
-        "leaping and writhing day and night in the blistering heat.",
-        3.2,
-        "shot_4",
-        "dramatic_pull"
-      ],
-      [
-        "By August, over four hundred people had joined the frenzy,",
-        3.5,
-        "shot_5",
-        "fast_push"
-      ],
-      [
-        "screaming in agony with blood soaking through their shoes.",
-        3.4,
-        "shot_6",
-        "camera_shake"
-      ],
-      [
-        "Instead of calling doctors, city officials made it worse.",
-        3.2,
-        "shot_7",
-        "whip_pan_right"
-      ],
-      [
-        "They hired dozens of musicians and built a massive wooden stage,",
-        3.6,
-        "shot_8",
-        "fast_push"
-      ],
-      [
-        "believing the dancers simply needed to sweat out the mania!",
-        3.2,
-        "shot_9",
-        "punch_zoom"
-      ],
-      [
-        "Up to fifteen people collapsed and died every single day,",
-        3.4,
-        "shot_10",
-        "camera_shake"
-      ],
-      [
-        "from massive heart attacks, strokes, and pure exhaustion.",
-        3.2,
-        "shot_11",
-        "dramatic_pull"
-      ],
-      [
-        "To this day, scientists still debate: was it mass hysteria,",
-        3.2,
-        "shot_12",
-        "fast_push"
-      ],
-      [
-        "or accidental poisoning from toxic ergot fungus on contaminated bread?",
-        3.8,
-        "shot_13",
-        "punch_zoom"
-      ],
-      [
-        "Subscribe to Dr. Hoot for more dark historical secrets science still cannot explain.",
-        4.2,
-        "shot_14",
-        "bounce_in"
-      ]
-    ],
-    "scene_queries": {
-      "shot_1": "Dancing plague of 1518",
-      "shot_2": "Dance of Death Holbein",
-      "shot_3": "Strasbourg Cathedral medieval",
-      "shot_4": "The Peasant Dance Bruegel",
-      "shot_5": "Danse Macabre",
-      "shot_6": "The Triumph of Death",
-      "shot_7": "Medieval town hall",
-      "shot_8": "Medieval musicians",
-      "shot_9": "The Garden of Earthly Delights",
-      "shot_10": "The Four Horsemen of the Apocalypse Durer",
-      "shot_11": "Apocalypse woodcut Durer",
-      "shot_12": "Ergot",
-      "shot_13": "Saint Anthony fire medieval",
-      "shot_14": "dr_hoot_pointing"
-    },
-    "keywords": [
-      "1518",
-      "STRASBOURG",
-      "DANCING",
-      "PLAGUE",
-      "FRENZY",
-      "400",
-      "BLOOD",
-      "STAGE",
-      "COLLAPSED",
-      "EXHAUSTION",
-      "HYSTERIA",
-      "ERGOT",
-      "FUNGUS",
-      "SUBSCRIBE",
-      "SCREAMING",
-      "DEATH"
-    ],
-    "tags": [
-      "#shorts",
-      "#history",
-      "#creepy",
-      "#unexplained",
-      "#mystery",
-      "#weirdhistory",
-      "#facts",
-      "#darkhistory"
-    ]
-  },
-  {
-    "id": "great_molasses_flood",
-    "title": "The 35 MPH Deadly Molasses Tsunami 🌊 #shorts",
-    "hook": "You have heard of deadly water tsunamis, but in 1919, a 25-foot wave of pure molasses swept through Boston at 35 miles an hour.",
-    "script": [
-      [
-        "You have heard of deadly water tsunamis, but in 1919, a 25-foot wave of pure molasses swept through Boston at 35 miles an hour.",
-        7.2,
-        "hook",
-        "fast_push"
-      ],
-      [
-        "A massive steel industrial tank containing 2.3 million gallons of fermented syrup suddenly exploded with a roar like machine gun fire.",
-        7.4,
-        "scene_1",
-        "dramatic_pull"
-      ],
-      [
-        "A two-story wall of thick brown syrup hurled through the streets, tearing buildings right off their concrete foundations.",
-        6.8,
-        "scene_2",
-        "whip_pan_right"
-      ],
-      [
-        "People and horses were caught in the sticky surge and instantly trapped like flies in amber as the syrup cooled and hardened.",
-        7.4,
-        "scene_3",
-        "fast_push"
-      ],
-      [
-        "The catastrophic wave claimed 21 lives and injured 150 people in one of the strangest disasters in American history.",
-        6.8,
-        "scene_4",
-        "whip_pan_left"
-      ],
-      [
-        "Locals swore that for decades afterward, on hot summer days, the entire city of Boston still smelled like sweet molasses.",
-        6.9,
-        "scene_5",
-        "punch_zoom"
-      ],
-      [
-        "If you were trapped in a 35 mile per hour syrup tsunami, what would you climb first? Tell Dr. Hoot below!",
-        4.6,
-        "outro",
-        "bounce_in"
-      ]
-    ],
-    "scene_queries": {
-      "hook": "Great Molasses Flood",
-      "scene_1": "Molasses tank Boston disaster 1919",
-      "scene_2": "Boston Molasses disaster wreckage",
-      "scene_3": "Boston North End historical 1919",
-      "scene_4": "Industrial disaster vintage newspaper 1919",
-      "scene_5": "Boston skyline historic vintage photo",
-      "outro": "dr_hoot_pointing"
-    },
-    "keywords": [
-      "1919",
-      "MOLASSES",
-      "TSUNAMI",
-      "BOSTON",
-      "35",
-      "MPH",
-      "EXPLODED",
-      "SURGE",
-      "TRAPPED",
-      "DISASTER",
-      "SWEPT",
-      "PANCAKES",
-      "CLIMB",
-      "HOOT"
-    ],
-    "tags": [
-      "#shorts",
-      "#history",
-      "#disaster",
-      "#weirdfacts",
-      "#boston",
-      "#americanhistory",
-      "#didyouknow"
-    ]
-  },
-  {
-    "id": "war_of_stray_dog",
-    "title": "The War Triggered by a Stray Dog 🐕 #shorts",
-    "hook": "Most wars in history were fought over land, gold, or religion. But in 1925, an entire war started because a soldier was chasing his dog.",
-    "script": [
-      [
-        "Most wars in history were fought over land, gold, or religion. But in 1925, an entire war started because a soldier was chasing his dog.",
-        7.4,
+        "In 1925, a smooth-talking con artist convinced scrap metal dealers that France was secretly tearing down the Eiffel Tower!",
+        6.0,
         "hook",
         "push_in"
       ],
       [
-        "Along the tense mountain border between Greece and Bulgaria, a Greek soldier's pet dog ran across the international border line.",
-        7.2,
+        "Victor Lustig forged fake government stationery and invited five wealthy businessmen to a secret hotel meeting.",
+        5.6,
         "scene_1",
-        "pan_right"
-      ],
-      [
-        "The soldier chased after his puppy into Bulgarian territory, and Bulgarian border guards shot him dead on sight.",
-        6.5,
-        "scene_2",
         "zoom_out"
       ],
       [
-        "Enraged by the shooting, the Greek army invaded Bulgaria, capturing towns and deploying heavy artillery across the region.",
-        6.8,
+        "He claimed maintenance costs were bankrupting Paris, and offered to sell them seven thousand tons of scrap iron.",
+        5.8,
+        "scene_2",
+        "pan_left"
+      ],
+      [
+        "One greedy dealer paid a massive suitcase of cash—and was too embarrassed to tell police when he realized it was fake!",
+        6.0,
         "scene_3",
         "push_in"
       ],
       [
-        "Over 50 soldiers lost their lives in the fighting before the League of Nations intervened and forced Greece to withdraw and pay damages.",
-        7.4,
+        "Because nobody reported him, Lustig came back a month later and sold the Eiffel Tower a second time!",
+        5.6,
         "scene_4",
-        "pan_left"
-      ],
-      [
-        "It goes down in military history as the Incident at Petrich, also known forever as the War of the Stray Dog.",
-        6.5,
-        "scene_5",
         "punch_zoom"
       ],
       [
-        "Subscribe to Dr. Hoot for more ridiculous moments in world history.",
-        4.2,
+        "Could anyone pull this off today? Tell Dr. Hoot below!",
+        3.6,
         "outro",
         "bounce_in"
       ]
     ],
     "scene_queries": {
-      "hook": "Incident at Petrich",
-      "scene_1": "Balkan Mountains landscape border",
-      "scene_2": "Greek soldier 1920s vintage military",
-      "scene_3": "Artillery World War I era Balkans",
-      "scene_4": "League of Nations Geneva meeting",
-      "scene_5": "Petrich Bulgaria vintage historic",
+      "hook": "Eiffel Tower Paris 1920s vintage",
+      "scene_1": "Victor Lustig mugshot portrait",
+      "scene_2": "Paris Hotel Crillon vintage",
+      "scene_3": "Vintage suitcase cash banknotes",
+      "scene_4": "Eiffel Tower iron structure close up",
       "outro": "dr_hoot_pointing"
     },
     "keywords": [
       "1925",
-      "WAR",
-      "STRAY",
-      "DOG",
-      "GREECE",
-      "BULGARIA",
-      "BORDER",
-      "INVADED",
-      "ARTILLERY",
-      "PETRICH",
-      "SUBSCRIBE"
+      "EIFFEL TOWER",
+      "LUSTIG",
+      "SCRAP",
+      "CASH",
+      "TWICE"
     ],
     "tags": [
       "#shorts",
       "#history",
-      "#military",
-      "#funnyhistory",
-      "#weirdhistory",
-      "#dogs",
+      "#paris",
+      "#eiffeltower",
+      "#truecrime",
       "#facts"
     ]
   },
   {
-    "id": "london_beer_flood",
-    "title": "The Day London Flooded With Beer 🍺 #shorts",
-    "hook": "In 1814, London witnessed one of the most bizarre accidents in history when a 15-foot tidal wave of pure beer flooded the city streets.",
+    "id": "samurai_fax_machine",
+    "title": "How Samurai and Fax Machines Existed Together ⚔️ #shorts",
+    "hook": "Believe it or not, when the first fax machine was invented, actual samurai warriors were still walking around Japan!",
     "script": [
       [
-        "In 1814, London witnessed one of the most bizarre accidents in history when a 15-foot tidal wave of pure beer flooded the city streets.",
-        7.1,
+        "Believe it or not, when the first fax machine was invented, actual samurai warriors were still walking around Japan!",
+        5.8,
         "hook",
         "push_in"
       ],
       [
-        "At the Meux Brewery in London, a massive 22-foot-tall wooden vat holding over 600,000 pints of dark porter beer burst open.",
-        7.2,
+        "In 1843, Scottish inventor Alexander Bain patented the electric printing telegraph—the world's very first fax machine.",
+        5.8,
         "scene_1",
         "zoom_out"
       ],
       [
-        "The force of the blast triggered a chain reaction, shattering neighboring vats and releasing over 320,000 gallons of alcohol in seconds.",
-        7.5,
+        "Meanwhile, Japan's samurai class wasn't officially abolished until the late 1860s and 1870s.",
+        5.4,
         "scene_2",
         "pan_right"
       ],
       [
-        "The tidal wave tore through brick walls, crushed surrounding tenements, and flooded basements where poor families were living.",
-        6.8,
+        "Even wilder: Nintendo was founded in 1889—meaning samurai veterans could have bought Nintendo playing cards!",
+        5.8,
         "scene_3",
         "push_in"
       ],
       [
-        "Eight people tragically drowned or suffocated in the alcohol wave before rescuers could pump the basements dry.",
-        6.5,
+        "History isn't neat chapters; timelines overlap in ways that break your brain.",
+        4.8,
         "scene_4",
-        "pan_left"
-      ],
-      [
-        "The disaster was officially ruled an Act of God by the courts, saving the brewery from bankruptcy while forever changing London brewing laws.",
-        7.4,
-        "scene_5",
         "punch_zoom"
       ],
       [
-        "Subscribe to Dr. Hoot for more shocking historical events they never taught in school.",
-        4.3,
+        "Which timeline overlap shocks you most? Tell Dr. Hoot!",
+        3.4,
         "outro",
         "bounce_in"
       ]
     ],
     "scene_queries": {
-      "hook": "London Beer Flood",
-      "scene_1": "Historic London brewery 19th century",
-      "scene_2": "Beer vat wooden brewery vintage engraving",
-      "scene_3": "St Giles London 1814 historic street",
-      "scene_4": "Old Bailey London 19th century courtroom",
-      "scene_5": "London 19th century vintage cityscape",
+      "hook": "Japanese samurai armor 1860s photo",
+      "scene_1": "Alexander Bain telegraph invention",
+      "scene_2": "Edo period samurai sword katana",
+      "scene_3": "Nintendo Hanafuda vintage cards",
+      "scene_4": "Meiji restoration Tokyo vintage",
       "outro": "dr_hoot_pointing"
     },
     "keywords": [
-      "1814",
-      "LONDON",
-      "BEER",
-      "FLOOD",
-      "BREWERY",
-      "PVRTER",
-      "BLAST",
-      "TIDAL",
-      "WAVE",
-      "BANKRUPTCY",
-      "SUBSCRIBE"
+      "SAMURAI",
+      "FAX",
+      "1843",
+      "NINTENDO",
+      "JAPAN",
+      "TIMELINE"
     ],
     "tags": [
       "#shorts",
       "#history",
-      "#london",
-      "#weirdhistory",
-      "#facts",
-      "#didyouknow",
-      "#disaster"
+      "#samurai",
+      "#japan",
+      "#mindblown",
+      "#facts"
     ]
   },
   {
-    "id": "tunguska_explosion",
-    "title": "The Cosmic Fireball That Flattened 80 Million Trees ☄️ #shorts",
-    "hook": "In 1908, a mysterious cosmic fireball exploded over Siberia with 1,000 times the power of the atomic bomb, leaving zero impact crater.",
+    "id": "dead_sea_scrolls_goat",
+    "title": "How a Lost Goat Found the Dead Sea Scrolls 🐐 #shorts",
+    "hook": "One of the greatest archaeological discoveries in human history happened because a teenager threw a rock at a goat!",
     "script": [
       [
-        "In 1908, a mysterious cosmic fireball exploded over Siberia with 1,000 times the power of the atomic bomb, leaving zero impact crater.",
-        7.4,
+        "One of the greatest archaeological discoveries in human history happened because a teenager threw a rock at a goat!",
+        5.8,
         "hook",
         "push_in"
       ],
       [
-        "The shockwave of the Tunguska explosion knocked people off their feet over 40 miles away and shattered windows for hundreds of miles.",
-        7.1,
+        "In 1947, a Bedouin shepherd was searching the dry cliffs near the Dead Sea for a stray animal.",
+        5.4,
         "scene_1",
-        "pan_right"
-      ],
-      [
-        "Over 80 million giant pine trees were instantly flattened in a radial butterfly pattern covering 830 square miles of dense forest.",
-        7.2,
-        "scene_2",
         "zoom_out"
       ],
       [
-        "In London and across Western Europe, the night sky glowed so bright with reflective cosmic dust that people could read newspapers at midnight.",
-        7.5,
+        "He tossed a stone into a dark cave opening—and heard the unmistakable shatter of ancient pottery.",
+        5.6,
+        "scene_2",
+        "pan_left"
+      ],
+      [
+        "Inside were tall clay jars stuffed with two-thousand-year-old leather scrolls wrapped in linen.",
+        5.6,
         "scene_3",
         "push_in"
       ],
       [
-        "When Russian expedition teams finally reached the remote epicenter 19 years later, they found trees scorched upright without branches.",
-        6.8,
+        "Those Dead Sea Scrolls turned out to be the oldest surviving biblical manuscripts ever found on Earth!",
+        5.6,
         "scene_4",
-        "pan_left"
-      ],
-      [
-        "Scientists concluded a 200-foot stony meteor disintegrated five miles in the air, creating a massive atmospheric airburst.",
-        7.2,
-        "scene_5",
         "punch_zoom"
       ],
       [
-        "Subscribe to Dr. Hoot for more terrifying cosmic mysteries from our universe.",
-        4.3,
+        "Ever find treasure by accident? Tell Dr. Hoot below!",
+        3.4,
         "outro",
         "bounce_in"
       ]
     ],
     "scene_queries": {
-      "hook": "Tunguska event",
-      "scene_1": "Siberian taiga forest pine trees",
-      "scene_2": "Tunguska Kulik expedition flattened trees",
-      "scene_3": "Noctilucent cloud glowing night sky",
-      "scene_4": "Leonid Kulik Tunguska expedition",
-      "scene_5": "Meteor airburst atmospheric explosion",
+      "hook": "Dead Sea Scrolls Qumran caves",
+      "scene_1": "Qumran desert cliffs Israel",
+      "scene_2": "Dead Sea Scroll parchment fragment",
+      "scene_3": "Ancient clay pottery jars Qumran",
+      "scene_4": "Shrine of the Book Jerusalem",
       "outro": "dr_hoot_pointing"
     },
     "keywords": [
-      "1908",
-      "TUNGUSKA",
-      "SIBERIA",
-      "EXPLOSION",
-      "80",
-      "MILLION",
-      "TREES",
-      "CRATER",
-      "METEOR",
-      "AIRBURST",
-      "SUBSCRIBE"
+      "GOAT",
+      "ROCK",
+      "1947",
+      "CAVE",
+      "SCROLLS",
+      "DEAD SEA"
     ],
     "tags": [
       "#shorts",
-      "#science",
-      "#space",
+      "#history",
+      "#archaeology",
+      "#deadseascrolls",
       "#mystery",
-      "#cosmic",
-      "#tunguska",
-      "#history",
       "#facts"
     ]
   },
   {
-    "id": "emu_war_1932",
-    "title": "The War Australia Lost to Birds 🦤 #shorts",
-    "hook": "In 1932, the Australian military deployed soldiers armed with machine guns to declare war on birds. And the birds won.",
+    "id": "pope_war_on_cats",
+    "title": "The Medieval Pope Who Declared War on Cats 🐈‍⬛ #shorts",
+    "hook": "In 1233, Pope Gregory the Ninth wrote a letter claiming black cats were evil—and accidentally helped trigger a plague!",
     "script": [
       [
-        "In 1932, the Australian military deployed soldiers armed with machine guns to declare war on birds. And the birds won.",
-        7.2,
+        "In 1233, Pope Gregory the Ninth wrote a letter claiming black cats were evil—and accidentally helped trigger a plague!",
+        6.0,
         "hook",
         "push_in"
       ],
       [
-        "Over 20,000 giant wild emus invaded Australian wheat farms during a scorching drought, eating crops and tearing down fences.",
-        7.4,
+        "Superstitious Europeans took the warning seriously and began hunting down cats across towns and villages.",
+        5.4,
         "scene_1",
         "zoom_out"
       ],
       [
-        "Desperate farmers begged the Minister of Defence for help, who sent heavy machine gunners with 10,000 rounds of ammunition.",
-        7.1,
+        "With fewer cats patrolling streets and barns, medieval rat populations exploded out of control.",
+        5.4,
         "scene_2",
         "pan_right"
       ],
       [
-        "When the soldiers opened fire, the emus split into tactical guerrilla squads, zig-zagging away at 30 miles an hour.",
-        6.8,
+        "A century later, fleas riding on those rats carried the Black Death across Europe, wiping out millions.",
+        5.8,
         "scene_3",
         "push_in"
       ],
       [
-        "Even after firing nearly 10,000 rounds, the military barely took down a fraction of the birds as machine guns jammed in the dust.",
-        7.5,
+        "Banning cats removed nature's best pest control right before humanity needed it most!",
+        5.2,
         "scene_4",
-        "pan_left"
-      ],
-      [
-        "The Australian army officially ordered a humiliated retreat, marking the only war in human history where humanity surrendered to flightless birds.",
-        7.8,
-        "scene_5",
         "punch_zoom"
       ],
       [
-        "Subscribe to Dr. Hoot for more absurd historical events they never taught in school.",
-        4.3,
+        "Are black cats lucky or unlucky? Tell Dr. Hoot below!",
+        3.6,
         "outro",
         "bounce_in"
       ]
     ],
     "scene_queries": {
-      "hook": "Emu War Australia 1932",
-      "scene_1": "Emu flock Australian outback vintage",
-      "scene_2": "Lewis gun World War I Australian soldiers",
-      "scene_3": "Wild emu running desert landscape",
-      "scene_4": "Australian outback drought 1930s historic",
-      "scene_5": "Australian army historic retreat vintage photo",
+      "hook": "Black cat medieval illustration",
+      "scene_1": "Pope Gregory IX portrait painting",
+      "scene_2": "Medieval European town engraving",
+      "scene_3": "Black Death plague doctor illustration",
+      "scene_4": "Rats medieval woodcut",
       "outro": "dr_hoot_pointing"
     },
     "keywords": [
-      "1932",
-      "AUSTRALIA",
-      "WAR",
-      "EMUS",
-      "MACHINE",
-      "GUNS",
-      "BIRDS",
-      "20000",
-      "WHEAT",
-      "GUERRILLA",
-      "RETREAT",
-      "SUBSCRIBE"
+      "1233",
+      "CATS",
+      "POPE",
+      "RATS",
+      "PLAGUE",
+      "MILLIONS"
     ],
     "tags": [
       "#shorts",
       "#history",
-      "#australia",
-      "#funnyhistory",
-      "#weirdhistory",
-      "#facts",
-      "#animals"
-    ]
-  },
-  {
-    "id": "voynich_manuscript",
-    "title": "The 600-Year-Old Book No Human Can Read 📜 #shorts",
-    "hook": "There is a 600-year-old medieval book that has defeated the greatest codebreakers in human history, including NASA, Alan Turing, and modern AI.",
-    "script": [
-      [
-        "There is a 600-year-old medieval book that has defeated the greatest codebreakers in human history, including NASA, Alan Turing, and modern AI.",
-        7.8,
-        "hook",
-        "push_in"
-      ],
-      [
-        "Discovered in 1912 by an antique book dealer, the Voynich Manuscript contains 240 pages of an alien script that exists nowhere else on Earth.",
-        7.9,
-        "scene_1",
-        "zoom_out"
-      ],
-      [
-        "The pages are packed with bizarre watercolor illustrations of unknown plants that do not exist, zodiac diagrams, and mysterious bathing nymphs.",
-        7.9,
-        "scene_2",
-        "pan_right"
-      ],
-      [
-        "Carbon-dating proves the vellum parchment was made between 1404 and 1438, meaning it is centuries older than any modern hoax.",
-        7.2,
-        "scene_3",
-        "push_in"
-      ],
-      [
-        "Linguists discovered the text follows natural language laws like Zipf law, meaning it is not random gibberish, but a real coherent language.",
-        7.8,
-        "scene_4",
-        "pan_left"
-      ],
-      [
-        "To this day, nobody knows who wrote it, what language it is in, or what forgotten knowledge is locked inside.",
-        6.8,
-        "scene_5",
-        "punch_zoom"
-      ],
-      [
-        "Subscribe to Dr. Hoot for more baffling historical mysteries from our world.",
-        4.3,
-        "outro",
-        "bounce_in"
-      ]
-    ],
-    "scene_queries": {
-      "hook": "Voynich manuscript",
-      "scene_1": "Voynich manuscript botanical page",
-      "scene_2": "Voynich manuscript astrological chart",
-      "scene_3": "Medieval manuscript parchment vellum",
-      "scene_4": "Cryptanalysis codebreaking vintage",
-      "scene_5": "Ancient library medieval manuscripts rare books",
-      "outro": "dr_hoot_pointing"
-    },
-    "keywords": [
-      "600",
-      "VOYNICH",
-      "MANUSCRIPT",
-      "CODEBREAKERS",
-      "NASA",
-      "ALAN",
-      "TURING",
-      "PLANTS",
-      "PARCHMENT",
-      "MYSTERY",
-      "SUBSCRIBE"
-    ],
-    "tags": [
-      "#shorts",
-      "#history",
-      "#mystery",
-      "#unexplained",
-      "#code",
-      "#crypto",
+      "#cats",
+      "#medieval",
       "#weirdhistory",
       "#facts"
     ]
   },
   {
-    "id": "operation_mincemeat",
-    "title": "The Dead Body That Tricked Adolf Hitler 🪖 #shorts",
-    "hook": "During World War II, British intelligence tricked Adolf Hitler into moving an entire army using a single dead body floating in the ocean.",
+    "id": "oxford_older_than_aztecs",
+    "title": "Why Oxford University Is Older Than the Aztecs 🎓 #shorts",
+    "hook": "Oxford University was already teaching students centuries before the Aztec Empire even built its capital city!",
     "script": [
       [
-        "During World War II, British intelligence tricked Adolf Hitler into moving an entire army using a single dead body floating in the ocean.",
-        7.5,
+        "Oxford University was already teaching students centuries before the Aztec Empire even built its capital city!",
+        5.8,
         "hook",
         "push_in"
       ],
       [
-        "In 1943, the Allies were planning to invade Sicily, but the island was heavily guarded by German forces.",
-        6.5,
+        "Teaching at Oxford began around 1096—when knights, castles, and medieval kings ruled England.",
+        5.4,
         "scene_1",
         "zoom_out"
       ],
       [
-        "British spies took the body of a homeless man named Glyndwr Michael, dressed him in a royal marine officer uniform, and named him Major William Martin.",
-        8.2,
+        "Meanwhile, the Aztecs didn't found Tenochtitlan in Mexico until the year 1325.",
+        5.2,
         "scene_2",
-        "pan_right"
+        "pan_left"
       ],
       [
-        "They handcuffed a briefcase to his wrist containing fake top-secret military letters claiming the Allies would invade Greece instead of Sicily.",
-        7.8,
+        "That means Oxford was over two hundred years old before the first Aztec temple stone was even laid!",
+        5.8,
         "scene_3",
         "push_in"
       ],
       [
-        "They dropped the body off the coast of Spain, where Nazi spies intercepted the papers and rushed them directly to Hitler desk.",
-        7.2,
+        "Students were writing essays in England while Europe still had zero idea the Americas existed.",
+        5.4,
         "scene_4",
-        "pan_left"
-      ],
-      [
-        "Hitler believed the fake papers completely, shifting thousands of panzer tanks away from Sicily and saving thousands of Allied soldiers lives.",
-        8.1,
-        "scene_5",
         "punch_zoom"
       ],
       [
-        "Subscribe to Dr. Hoot for more genius spy operations they never taught you.",
-        4.3,
+        "Would you study at medieval Oxford? Tell Dr. Hoot!",
+        3.4,
         "outro",
         "bounce_in"
       ]
     ],
     "scene_queries": {
-      "hook": "Operation Mincemeat",
-      "scene_1": "Allied invasion of Sicily 1943",
-      "scene_2": "Royal Marines uniform World War II",
-      "scene_3": "Briefcase top secret military document vintage",
-      "scene_4": "Spanish coast Atlantic sea vintage photo",
-      "scene_5": "Panzer division World War II Greece",
+      "hook": "University of Oxford Radcliffe Camera",
+      "scene_1": "Oxford medieval college quad",
+      "scene_2": "Tenochtitlan Aztec painting",
+      "scene_3": "Aztec stone sun calendar",
+      "scene_4": "Ancient Oxford Bodleian Library",
       "outro": "dr_hoot_pointing"
     },
     "keywords": [
-      "OPERATION",
-      "MINCEMEAT",
-      "HITLER",
-      "DEAD",
-      "BODY",
-      "SICILY",
-      "BRIEFCASE",
-      "SPY",
-      "PANZER",
-      "ALLIED",
-      "SUBSCRIBE"
+      "OXFORD",
+      "1096",
+      "AZTECS",
+      "1325",
+      "OLDER",
+      "TEMPLE"
     ],
     "tags": [
       "#shorts",
       "#history",
-      "#ww2",
-      "#military",
-      "#spies",
-      "#weirdhistory",
-      "#genius",
+      "#oxford",
+      "#aztec",
+      "#mindblown",
       "#facts"
     ]
   },
   {
-    "id": "lake_peigneur_disaster",
-    "title": "The Lake That Swallowed Itself 🌀 #shorts",
-    "hook": "In 1980, a 10-foot-deep freshwater lake in Louisiana suddenly turned into a giant swirling whirlpool and vanished into the center of the Earth.",
+    "id": "terracotta_army_weapons",
+    "title": "Why the Terracotta Army's Swords Never Rusted ⚔️ #shorts",
+    "hook": "When farmers dug up China's two-thousand-year-old Terracotta Army, their bronze swords were still razor-sharp!",
     "script": [
       [
-        "In 1980, a 10-foot-deep freshwater lake in Louisiana suddenly turned into a giant swirling whirlpool and vanished into the center of the Earth.",
-        7.8,
+        "When farmers dug up China's two-thousand-year-old Terracotta Army, their bronze swords were still razor-sharp!",
+        5.8,
         "hook",
         "push_in"
       ],
       [
-        "A Texaco oil drilling rig made a catastrophic miscalculation and accidentally drilled directly into the roof of an active salt mine underneath the lake.",
-        8.2,
+        "Buried in 210 BC to guard Emperor Qin Shi Huang, eight thousand life-sized clay warriors stood in battle formation.",
+        5.8,
         "scene_1",
         "zoom_out"
       ],
       [
-        "Water rushed into the salt cavern at incredible speed, dissolving the salt pillars and creating a catastrophic underground sinkhole.",
-        7.6,
+        "Shockingly, the forty thousand real weapons they held showed almost zero rust after two millennia underground.",
+        5.8,
         "scene_2",
         "pan_right"
       ],
       [
-        "The whirlpool sucked down the entire multi-million dollar oil rig, 11 barges, trees, and 65 acres of surrounding land.",
-        7.4,
+        "Scientists discovered the blades had a microscopic chromium coating—a technique the West didn't patent until 1937!",
+        6.0,
         "scene_3",
         "push_in"
       ],
       [
-        "The suction was so violent it reversed the flow of the Delcambre Canal, creating a temporary 150-foot waterfall of ocean water.",
-        7.5,
+        "Combined with Xi'an's dense alkaline soil, those ancient blades stayed shiny enough to slice paper!",
+        5.4,
         "scene_4",
-        "pan_left"
-      ],
-      [
-        "Miraculously, every single one of the 55 underground miners and all rig workers escaped alive before the lake refilled with saltwater.",
-        8.1,
-        "scene_5",
         "punch_zoom"
       ],
       [
-        "Subscribe to Dr. Hoot for more terrifying geological disasters that actually happened.",
-        4.3,
+        "How did ancient smiths do it? Tell Dr. Hoot below!",
+        3.4,
         "outro",
         "bounce_in"
       ]
     ],
     "scene_queries": {
-      "hook": "Lake Peigneur disaster",
-      "scene_1": "Oil drilling rig Lake Peigneur 1980",
-      "scene_2": "Underground salt mine cavern giant",
-      "scene_3": "Whirlpool vortex water aerial view",
-      "scene_4": "Waterfall cascade rushing water",
-      "scene_5": "Lake Peigneur Louisiana aerial",
+      "hook": "Terracotta Army Xian China",
+      "scene_1": "Terracotta warriors formation pit",
+      "scene_2": "Qin Shi Huang bronze sword",
+      "scene_3": "Qin Shi Huang emperor portrait",
+      "scene_4": "Terracotta warrior close up face",
       "outro": "dr_hoot_pointing"
     },
     "keywords": [
-      "LAKE",
-      "PEIGNEUR",
-      "LOUISIANA",
-      "WHIRLPOOL",
-      "TEXACO",
-      "DRILLING",
-      "SALT",
-      "MINE",
-      "SINKHOLE",
-      "WATERFALL",
-      "SUBSCRIBE"
-    ],
-    "tags": [
-      "#shorts",
-      "#science",
-      "#disaster",
-      "#geology",
-      "#weirdhistory",
-      "#facts",
-      "#louisiana"
-    ]
-  },
-  {
-    "id": "antikythera_mechanism",
-    "title": "The 2,000-Year-Old Greek Computer ⚙️ #shorts",
-    "hook": "In 1901, divers discovered a corroded brass artifact at the bottom of the Mediterranean Sea that rewrote human technological history.",
-    "script": [
-      [
-        "In 1901, divers discovered a corroded brass artifact at the bottom of the Mediterranean Sea that rewrote human technological history.",
-        7.4,
-        "hook",
-        "push_in"
-      ],
-      [
-        "Known as the Antikythera Mechanism, it was pulled from an ancient shipwreck dating back to over 2,000 years ago.",
-        6.8,
-        "scene_1",
-        "zoom_out"
-      ],
-      [
-        "When X-ray CT scans looked inside the rusted lump, scientists were stunned to find over 30 precision bronze gear wheels.",
-        7.4,
-        "scene_2",
-        "pan_right"
-      ],
-      [
-        "It was literally an ancient analog astronomical computer used to predict solar eclipses, planetary movements, and Olympic Games decades in advance.",
-        8.4,
-        "scene_3",
-        "push_in"
-      ],
-      [
-        "Historians had believed mechanical gear technology this advanced was invented in 14th-century Europe, but the Greeks built it 1,500 years earlier.",
-        8.2,
-        "scene_4",
-        "pan_left"
-      ],
-      [
-        "No other machine of comparable complexity was built again until the invention of medieval mechanical clocks over a thousand years later.",
-        7.8,
-        "scene_5",
-        "punch_zoom"
-      ],
-      [
-        "Subscribe to Dr. Hoot for more lost ancient technologies that break history.",
-        4.3,
-        "outro",
-        "bounce_in"
-      ]
-    ],
-    "scene_queries": {
-      "hook": "Antikythera mechanism",
-      "scene_1": "Antikythera shipwreck Mediterranean underwater",
-      "scene_2": "Bronze gears mechanical clockwork antique",
-      "scene_3": "Antikythera mechanism reconstruction model",
-      "scene_4": "Ancient Greek astronomy armillary sphere",
-      "scene_5": "National Archaeological Museum Athens Antikythera",
-      "outro": "dr_hoot_pointing"
-    },
-    "keywords": [
-      "ANTIKYTHERA",
-      "MECHANISM",
-      "GREEK",
-      "COMPUTER",
-      "BRASS",
-      "GEARS",
-      "ASTRONOMY",
-      "ECLIPSES",
-      "1500",
-      "CLOCKS",
-      "SUBSCRIBE"
+      "TERRACOTTA",
+      "SWORDS",
+      "210 BC",
+      "RUST",
+      "CHROMIUM",
+      "SHARP"
     ],
     "tags": [
       "#shorts",
       "#history",
-      "#science",
-      "#technology",
-      "#ancientgreece",
+      "#china",
+      "#terracotta",
       "#archaeology",
       "#facts"
     ]
   },
   {
-    "id": "viking_berserkers",
-    "title": "The Terrifying Secret of Viking Berserkers 🪓 #shorts",
-    "hook": "Viking berserkers were warriors so terrifying in battle that they fought completely naked, bit their iron shields, and felt zero pain.",
+    "id": "chrysler_building_secret_spire",
+    "title": "The Secret Spire Hidden Inside the Chrysler Building 🏙️ #shorts",
+    "hook": "In 1929, New York architects secretly hid a massive steel spire inside a skyscraper just to win a race!",
     "script": [
       [
-        "Viking berserkers were warriors so terrifying in battle that they fought completely naked, bit their iron shields, and felt zero pain.",
-        7.2,
+        "In 1929, New York architects secretly hid a massive steel spire inside a skyscraper just to win a race!",
+        5.8,
         "hook",
         "push_in"
       ],
       [
-        "Ancient Norse sagas recorded that berserkers entered a state of uncontrollable fury called berserkergang, where they fought with superhuman strength.",
-        8.1,
+        "The Chrysler Building and 40 Wall Street were locked in a fierce battle to become the world's tallest building.",
+        5.8,
         "scene_1",
         "zoom_out"
       ],
       [
-        "They howled like wolves, charged through enemy spear lines without armor, and could not distinguish between friend and foe.",
-        7.5,
+        "40 Wall Street finished first and proudly claimed the title—thinking they had crushed their rival.",
+        5.4,
         "scene_2",
-        "pan_right"
+        "pan_left"
       ],
       [
-        "For centuries, historians debated whether this was pure adrenaline, ritual battle psychosis, or something much wilder.",
-        7.1,
+        "Days later, Chrysler workers secretly hoisted a hidden 185-foot stainless steel spire straight through the roof!",
+        6.0,
         "scene_3",
         "push_in"
       ],
       [
-        "Recent botanical research suggests berserkers consumed Henbane or Fly Agaric mushrooms before combat, inducing extreme delirium, rage, and numbness to wounds.",
-        8.4,
+        "In ninety minutes, the Chrysler Building stole the world record by over a hundred feet!",
+        5.2,
         "scene_4",
-        "pan_left"
-      ],
-      [
-        "After the drug wore off, the warriors would collapse in total physical and emotional exhaustion for days.",
-        6.8,
-        "scene_5",
         "punch_zoom"
       ],
       [
-        "Subscribe to Dr. Hoot for more wild historical warriors and untold secrets.",
-        4.3,
+        "Was that genius or unfair? Tell Dr. Hoot below!",
+        3.4,
         "outro",
         "bounce_in"
       ]
     ],
     "scene_queries": {
-      "hook": "Viking berserker painting Peter Nicolai Arbo",
-      "scene_1": "Viking warrior axe battle painting",
-      "scene_2": "Lewis chessmen warder biting shield",
-      "scene_3": "Viking longship storm ocean painting",
-      "scene_4": "Amanita muscaria mushroom forest",
-      "scene_5": "Norse mythology valhalla painting",
+      "hook": "Chrysler Building New York spire",
+      "scene_1": "Chrysler Building construction 1929",
+      "scene_2": "40 Wall Street Manhattan skyscraper",
+      "scene_3": "Chrysler Building Art Deco crown",
+      "scene_4": "New York skyline 1930s vintage",
       "outro": "dr_hoot_pointing"
     },
     "keywords": [
-      "VIKING",
-      "BERSERKERS",
-      "NORSE",
-      "SUPERHUMAN",
-      "SHIELD",
-      "WOLVES",
-      "HENBANE",
-      "MUSHROOMS",
-      "RAGE",
-      "WARRIORS",
-      "SUBSCRIBE"
+      "1929",
+      "CHRYSLER",
+      "SECRET",
+      "SPIRE",
+      "TALLEST",
+      "STOLE"
     ],
     "tags": [
       "#shorts",
       "#history",
-      "#vikings",
-      "#warriors",
-      "#norse",
-      "#weirdhistory",
-      "#didyouknow",
-      "#facts"
-    ]
-  },
-  {
-    "id": "pompeii_graffiti",
-    "title": "The Hilarious Insults Found on Pompeii Walls 🏛️ #shorts",
-    "hook": "When Mount Vesuvius buried Pompeii in 79 AD, it froze the city in volcanic ash. But the funniest thing preserved was Roman graffiti.",
-    "script": [
-      [
-        "When Mount Vesuvius buried Pompeii in 79 AD, it froze the city in volcanic ash. But the funniest thing preserved was Roman graffiti.",
-        7.4,
-        "hook",
-        "push_in"
-      ],
-      [
-        "Instead of lofty philosophical quotes, archaeologists found thousands of hilarious, petty messages scratched into plaster tavern walls.",
-        7.6,
-        "scene_1",
-        "zoom_out"
-      ],
-      [
-        "One wall review read: Quote, The baker here is a thief, do not buy his bread, while another said: I made bread here.",
-        7.4,
-        "scene_2",
-        "pan_right"
-      ],
-      [
-        "Someone scratched: Epaphra, you are completely bald, right outside a public bathhouse for everyone to see.",
-        6.8,
-        "scene_3",
-        "push_in"
-      ],
-      [
-        "Another frustrated Roman simply wrote: We have two whole walls full of graffiti, and I am surprised the wall hasn not collapsed under the weight of your nonsense.",
-        8.5,
-        "scene_4",
-        "pan_left"
-      ],
-      [
-        "It proves that 2,000 years ago, ancient humans were complaining and trolling on walls exactly like people do on the internet today.",
-        7.8,
-        "scene_5",
-        "punch_zoom"
-      ],
-      [
-        "Subscribe to Dr. Hoot for more hilarious moments from human history.",
-        4.3,
-        "outro",
-        "bounce_in"
-      ]
-    ],
-    "scene_queries": {
-      "hook": "Pompeii ruins Mount Vesuvius painting",
-      "scene_1": "Ancient Roman street Pompeii ruins",
-      "scene_2": "Roman tavern fresco Pompeii",
-      "scene_3": "Ancient Roman graffiti inscription stone",
-      "scene_4": "Pompeii plaster wall fresco preserved",
-      "scene_5": "Pompeii amphitheatre ancient Roman ruins",
-      "outro": "dr_hoot_pointing"
-    },
-    "keywords": [
-      "POMPEII",
-      "VESUVIUS",
-      "GRAFFITI",
-      "ROMAN",
-      "TAVERN",
-      "INSULTS",
-      "WALLS",
-      "INTERNET",
-      "TROLLING",
-      "FUNNY",
-      "SUBSCRIBE"
-    ],
-    "tags": [
-      "#shorts",
-      "#history",
-      "#pompeii",
-      "#rome",
-      "#funnyhistory",
-      "#ancientrome",
-      "#didyouknow"
-    ]
-  },
-  {
-    "id": "mad_jack_churchill",
-    "title": "The WWII Soldier Who Fought With a Sword 🏹 #shorts",
-    "hook": "In World War II, while every soldier carried automatic rifles and tanks, one British commando fought with a Scottish broadsword and a longbow.",
-    "script": [
-      [
-        "In World War II, while every soldier carried automatic rifles and tanks, one British commando fought with a Scottish broadsword and a longbow.",
-        7.8,
-        "hook",
-        "push_in"
-      ],
-      [
-        "His name was Lieutenant Colonel Jack Churchill, nicknamed Mad Jack by his men for his sheer fearlessness.",
-        6.8,
-        "scene_1",
-        "zoom_out"
-      ],
-      [
-        "In 1940 in France, Jack scored the only recorded kill of World War II with a medieval English longbow, taking down a German patrol officer.",
-        8.2,
-        "scene_2",
-        "pan_right"
-      ],
-      [
-        "During the Salerno invasion in Italy, Jack charged into a German garrison holding only his broadsword, capturing 42 German soldiers single-handedly.",
-        8.4,
-        "scene_3",
-        "push_in"
-      ],
-      [
-        "He always insisted on marching into combat playing loud bagpipes, stating: Quote, Any officer who goes into action without his sword is improperly dressed.",
-        8.6,
-        "scene_4",
-        "pan_left"
-      ],
-      [
-        "He survived the war, escaped two concentration camps, and lived to the age of 89 as one of history most eccentric warriors.",
-        7.8,
-        "scene_5",
-        "punch_zoom"
-      ],
-      [
-        "Subscribe to Dr. Hoot for more unbelievable real-life war heroes.",
-        4.3,
-        "outro",
-        "bounce_in"
-      ]
-    ],
-    "scene_queries": {
-      "hook": "Jack Churchill British commando",
-      "scene_1": "British Commandos World War II training",
-      "scene_2": "English longbow archer vintage",
-      "scene_3": "Scottish broadsword claymore antique",
-      "scene_4": "Bagpipes Scottish highland soldier vintage",
-      "scene_5": "Allied soldiers landing craft World War II",
-      "outro": "dr_hoot_pointing"
-    },
-    "keywords": [
-      "MAD",
-      "JACK",
-      "CHURCHILL",
-      "WWII",
-      "SWORD",
-      "LONGBOW",
-      "COMMANDO",
-      "BAGPIPES",
-      "SALERNO",
-      "WARRIOR",
-      "SUBSCRIBE"
-    ],
-    "tags": [
-      "#shorts",
-      "#history",
-      "#ww2",
-      "#military",
-      "#warheroes",
-      "#weirdhistory",
-      "#british",
-      "#facts"
-    ]
-  },
-  {
-    "id": "roman_concrete",
-    "title": "Why Ancient Roman Concrete Heals Itself 🏛️ #shorts",
-    "hook": "Modern concrete structures like bridges and dams crack and crumble after 50 to 100 years. Yet 2,000-year-old Roman harbors are still standing strong.",
-    "script": [
-      [
-        "Modern concrete structures like bridges and dams crack and crumble after 50 to 100 years. Yet 2,000-year-old Roman harbors are still standing strong.",
-        8.2,
-        "hook",
-        "push_in"
-      ],
-      [
-        "For centuries, scientists could not explain how the Roman Pantheon dome, built in 125 AD, survived earthquakes and rain with zero steel reinforcement.",
-        8.4,
-        "scene_1",
-        "zoom_out"
-      ],
-      [
-        "In 2023, MIT researchers finally solved the mystery: Roman concrete possesses self-healing superpowers.",
-        6.8,
-        "scene_2",
-        "pan_right"
-      ],
-      [
-        "Romans mixed volcanic ash with quicklime at scorching temperatures, creating tiny white mineral deposits called lime clasts.",
-        7.5,
-        "scene_3",
-        "push_in"
-      ],
-      [
-        "Whenever water seeps into a micro-crack, it reacts with the lime clasts, crystallizing into calcium carbonate and sealing the crack shut automatically.",
-        8.2,
-        "scene_4",
-        "pan_left"
-      ],
-      [
-        "In seawater, the concrete actually grows stronger over time, proving ancient Roman engineers were 2,000 years ahead of modern chemistry.",
-        7.8,
-        "scene_5",
-        "punch_zoom"
-      ],
-      [
-        "Subscribe to Dr. Hoot for more lost ancient engineering secrets.",
-        4.3,
-        "outro",
-        "bounce_in"
-      ]
-    ],
-    "scene_queries": {
-      "hook": "Pantheon Rome interior dome",
-      "scene_1": "Roman harbor ruins Caesarea underwater",
-      "scene_2": "Roman concrete ancient wall brickwork",
-      "scene_3": "Volcanic ash Pozzuoli Naples Italy",
-      "scene_4": "Microscopic mineral crystals calcium carbonate",
-      "scene_5": "Colosseum Rome ancient Roman architecture",
-      "outro": "dr_hoot_pointing"
-    },
-    "keywords": [
-      "ROMAN",
-      "CONCRETE",
-      "SELF-HEALING",
-      "PANTHEON",
-      "MIT",
-      "VOLCANIC",
-      "LIME",
-      "SEAWATER",
-      "ENGINEERING",
-      "ANCIENT",
-      "SUBSCRIBE"
-    ],
-    "tags": [
-      "#shorts",
-      "#science",
-      "#history",
-      "#engineering",
-      "#ancientrome",
+      "#nyc",
       "#architecture",
+      "#skyscrapers",
       "#facts"
     ]
   },
   {
-    "id": "paris_catacombs",
-    "title": "The 6 Million Skeletons Hidden Under Paris 💀 #shorts",
-    "hook": "Beneath the romantic cafes, fashion boutiques, and streets of Paris lies a 200-mile labyrinth packed with the bones of six million people.",
+    "id": "wright_brothers_bicycle_shop",
+    "title": "How Two Bicycle Mechanics Beat a Million-Dollar Lab ✈️ #shorts",
+    "hook": "In 1903, a government scientist spent seventy thousand dollars failing to fly—while two bicycle mechanics succeeded on peanuts!",
     "script": [
       [
-        "Beneath the romantic cafes, fashion boutiques, and streets of Paris lies a 200-mile labyrinth packed with the bones of six million people.",
-        7.5,
+        "In 1903, a government scientist spent seventy thousand dollars failing to fly—while two bicycle mechanics succeeded on peanuts!",
+        6.0,
         "hook",
         "push_in"
       ],
       [
-        "In the late 1700s, Paris cemeteries became so overflowing with corpses that city basements began collapsing under the smell of rotting flesh.",
-        8.1,
+        "Samuel Langley had Pentagon funding, top engineers, and the New York Times cheering him on.",
+        5.4,
         "scene_1",
         "zoom_out"
       ],
       [
-        "To prevent a citywide epidemic, the king ordered bodies dug up at night and transported into abandoned ancient limestone quarries beneath the streets.",
-        8.2,
+        "His Aerodrome crashed straight into the Potomac River twice like a brick.",
+        5.0,
         "scene_2",
         "pan_right"
       ],
       [
-        "Between 1786 and 1814, priests organized solemn nightly processions carrying millions of skeletons into the dark underworld.",
-        7.4,
+        "Nine days later, Orville and Wilbur Wright—who didn't even have college degrees—flew at Kitty Hawk!",
+        5.8,
         "scene_3",
         "push_in"
       ],
       [
-        "Quarry workers meticulously stacked the skulls and femurs into neat decorative walls, creating a haunting subterranean necropolis.",
-        7.5,
+        "They built their own wind tunnel out of scrap wood and solved flight for under a thousand dollars!",
+        5.6,
         "scene_4",
-        "pan_left"
-      ],
-      [
-        "Today, only a small fraction is open to tourists, while hundreds of miles of pitch-black flooded tunnels remain illegal and uncharted.",
-        7.8,
-        "scene_5",
         "punch_zoom"
       ],
       [
-        "Subscribe to Dr. Hoot for more dark secrets hidden underneath the world.",
-        4.3,
+        "Passion beats big budgets—agree? Tell Dr. Hoot!",
+        3.4,
         "outro",
         "bounce_in"
       ]
     ],
     "scene_queries": {
-      "hook": "Catacombs of Paris skull wall",
-      "scene_1": "Holy Innocents Cemetery Paris historical engraving",
-      "scene_2": "Limestone quarry underground Paris catacombs",
-      "scene_3": "Night funeral procession torchlight vintage painting",
-      "scene_4": "Paris catacombs stacked bones corridor",
-      "scene_5": "Paris aerial cityscape Eiffel Tower vintage",
+      "hook": "Wright Flyer Kitty Hawk 1903",
+      "scene_1": "Samuel Langley Aerodrome 1903",
+      "scene_2": "Wright brothers bicycle shop Dayton",
+      "scene_3": "Orville and Wilbur Wright portrait",
+      "scene_4": "Wright Flyer in flight 1903",
       "outro": "dr_hoot_pointing"
     },
     "keywords": [
-      "PARIS",
-      "CATACOMBS",
-      "6",
-      "MILLION",
-      "SKELETONS",
-      "SKULLS",
-      "CEMETERIES",
-      "LABYRINTH",
-      "UNDERGROUND",
-      "NECROPOLIS",
-      "SUBSCRIBE"
-    ],
-    "tags": [
-      "#shorts",
-      "#history",
-      "#creepy",
-      "#paris",
-      "#catacombs",
-      "#darkhistory",
-      "#mystery",
-      "#travel"
-    ]
-  },
-  {
-    "id": "spruce_goose",
-    "title": "The Monster Plane Built Out of Wood ✈️ #shorts",
-    "hook": "During World War II, an eccentric billionaire built the largest flying boat in human history, and he built the entire thing out of wood.",
-    "script": [
-      [
-        "During World War II, an eccentric billionaire built the largest flying boat in human history, and he built the entire thing out of wood.",
-        7.6,
-        "hook",
-        "push_in"
-      ],
-      [
-        "Fearing Nazi submarines were sinking Allied transport ships, tycoon Howard Hughes designed the massive H-4 Hercules, nicknamed the Spruce Goose.",
-        8.4,
-        "scene_1",
-        "zoom_out"
-      ],
-      [
-        "Because wartime aluminum and steel were severely rationed, Hughes constructed the five-story-tall aircraft almost entirely from laminated birch wood.",
-        8.2,
-        "scene_2",
-        "pan_right"
-      ],
-      [
-        "Its wingspan of 320 feet was longer than a football field, powered by eight giant 28-cylinder radial engines.",
-        7.2,
-        "scene_3",
-        "push_in"
-      ],
-      [
-        "Critics in Congress accused Hughes of wasting millions on a plane that could never fly and launched a hostile Senate investigation.",
-        7.4,
-        "scene_4",
-        "pan_left"
-      ],
-      [
-        "To silence his doubters, Hughes personally took the controls in 1947, lifting the 400,000-pound wooden giant into the air over California waters.",
-        8.2,
-        "scene_5",
-        "punch_zoom"
-      ],
-      [
-        "Subscribe to Dr. Hoot for more wild aviation marvels from history.",
-        4.3,
-        "outro",
-        "bounce_in"
-      ]
-    ],
-    "scene_queries": {
-      "hook": "Hughes H-4 Hercules flight 1947",
-      "scene_1": "Howard Hughes portrait 1940s vintage",
-      "scene_2": "Spruce Goose construction wooden frame",
-      "scene_3": "Pratt Whitney radial aircraft engine vintage",
-      "scene_4": "US Senate investigation hearing 1947 vintage",
-      "scene_5": "Hughes H-4 Hercules flying boat water takeoff",
-      "outro": "dr_hoot_pointing"
-    },
-    "keywords": [
-      "SPRUCE",
-      "GOOSE",
-      "HOWARD",
-      "HUGHES",
-      "WOODEN",
-      "PLANE",
-      "320",
-      "FEET",
-      "WINGS",
-      "ENGINES",
-      "AVIATION",
-      "SUBSCRIBE"
+      "1903",
+      "BICYCLE",
+      "WRIGHT",
+      "LANGLEY",
+      "CRASHED",
+      "FLIGHT"
     ],
     "tags": [
       "#shorts",
       "#history",
       "#aviation",
-      "#planes",
-      "#engineering",
-      "#howardhughes",
-      "#ww2",
-      "#facts"
-    ]
-  },
-  {
-    "id": "voyager_golden_record",
-    "title": "The Golden Time Capsule Traveling Deep Space 🛸 #shorts",
-    "hook": "Right now, 15 billion miles away from Earth, a gold-plated copper phonograph record is drifting alone through the freezing silence of interstellar space.",
-    "script": [
-      [
-        "Right now, 15 billion miles away from Earth, a gold-plated copper phonograph record is drifting alone through the freezing silence of interstellar space.",
-        8.2,
-        "hook",
-        "push_in"
-      ],
-      [
-        "Launched in 1977 aboard the Voyager probes, the Golden Record was curated by astronomer Carl Sagan as a message in a bottle for extraterrestrial civilizations.",
-        8.5,
-        "scene_1",
-        "zoom_out"
-      ],
-      [
-        "It contains greetings in 55 human languages, sounds of thunder, whale songs, laughter, and musical masterpieces from Bach to Chuck Berry.",
-        8.1,
-        "scene_2",
-        "pan_right"
-      ],
-      [
-        "It also stores 115 encoded analog photos explaining human anatomy, DNA structure, mathematics, and our solar system address.",
-        7.8,
-        "scene_3",
-        "push_in"
-      ],
-      [
-        "Protected by an electroplated gold cover and an ultra-pure uranium-238 clock, the record will survive in deep space for over one billion years.",
-        8.2,
-        "scene_4",
-        "pan_left"
-      ],
-      [
-        "Long after our sun burns out and humanity is extinct, our music, laughter, and greetings will continue wandering the Milky Way forever.",
-        8.4,
-        "scene_5",
-        "punch_zoom"
-      ],
-      [
-        "Subscribe to Dr. Hoot for more mind-expanding cosmic wonders.",
-        4.3,
-        "outro",
-        "bounce_in"
-      ]
-    ],
-    "scene_queries": {
-      "hook": "Voyager Golden Record cover",
-      "scene_1": "Voyager 1 spacecraft deep space rendering",
-      "scene_2": "Carl Sagan with Voyager golden record 1977",
-      "scene_3": "Voyager golden record diagram symbols",
-      "scene_4": "Milky Way galaxy stars deep space Hubble",
-      "scene_5": "Interstellar space probe Voyager artist concept",
-      "outro": "dr_hoot_pointing"
-    },
-    "keywords": [
-      "VOYAGER",
-      "GOLDEN",
-      "RECORD",
-      "15",
-      "BILLION",
-      "MILES",
-      "CARL",
-      "SAGAN",
-      "INTERSTELLAR",
-      "SPACE",
-      "ALIENS",
-      "SUBSCRIBE"
-    ],
-    "tags": [
-      "#shorts",
-      "#space",
+      "#wrightbrothers",
       "#science",
-      "#voyager",
-      "#carlsagan",
-      "#universe",
-      "#astronomy",
       "#facts"
     ]
   },
   {
-    "id": "spartan_laconic_wit",
-    "title": "The 1-Word Threat That Terrified an Empire ⚔️ #shorts",
-    "hook": "King Philip of Macedon conquered ancient Greece with the fiercest army in the world, until he sent a terrifying ultimatum to Sparta.",
+    "id": "titanic_coal_fire",
+    "title": "The Secret Fire Burning Inside the Titanic Before It Sailed 🔥 #shorts",
+    "hook": "Before the Titanic ever hit an iceberg, a massive fire had already been burning inside its hull for ten days!",
     "script": [
       [
-        "King Philip of Macedon conquered ancient Greece with the fiercest army in the world, until he sent a terrifying ultimatum to Sparta.",
-        7.4,
-        "hook",
-        "push_in"
-      ],
-      [
-        "Philip, the father of Alexander the Great, sent a message to the Spartan elders: Quote, You are advised to surrender without further delay.",
-        8.1,
-        "scene_1",
-        "zoom_out"
-      ],
-      [
-        "His letter threatened: If I bring my army into your land, I will destroy your farms, slay your people, and raze your city to the ground.",
-        7.8,
-        "scene_2",
-        "pan_right"
-      ],
-      [
-        "The Spartans were legendary for their cold, razor-sharp brevity known to history as Laconic wit.",
-        6.8,
-        "scene_3",
-        "push_in"
-      ],
-      [
-        "Instead of begging for peace or writing an army treaty, the Spartans sent back a scroll containing only a single word: Quote, If.",
-        7.6,
-        "scene_4",
-        "pan_left"
-      ],
-      [
-        "Philip and Alexander both chose to completely bypass Sparta, and neither ever attempted to march an army into Spartan territory again.",
-        8.1,
-        "scene_5",
-        "punch_zoom"
-      ],
-      [
-        "Subscribe to Dr. Hoot for more legendary moments from ancient history.",
-        4.3,
-        "outro",
-        "bounce_in"
-      ]
-    ],
-    "scene_queries": {
-      "hook": "Spartan warrior hoplite helmet bronze",
-      "scene_1": "Philip II of Macedon bust ancient sculpture",
-      "scene_2": "Macedonian phalanx battle painting",
-      "scene_3": "Sparta ruins Taygetus mountains Greece",
-      "scene_4": "Ancient Greek papyrus scroll seal vintage",
-      "scene_5": "Alexander the Great mosaic battle of Issus",
-      "outro": "dr_hoot_pointing"
-    },
-    "keywords": [
-      "SPARTA",
-      "PHILIP",
-      "MACEDON",
-      "ALEXANDER",
-      "LACONIC",
-      "IF",
-      "ULTIMATUM",
-      "WARRIOR",
-      "HOPLITE",
-      "EMPIRE",
-      "SUBSCRIBE"
-    ],
-    "tags": [
-      "#shorts",
-      "#history",
-      "#sparta",
-      "#ancientgreece",
-      "#alexanderthegreat",
-      "#military",
-      "#facts",
-      "#badass"
-    ]
-  },
-  {
-    "id": "khalid_ibn_walid_tactics",
-    "title": "The General Who Fought 100 Battles and Lost Zero 🗡️ #shorts",
-    "hook": "Alexander the Great and Napoleon are famous, but history most undefeated military genius fought over 100 battles and lost exactly zero.",
-    "script": [
-      [
-        "Alexander the Great and Napoleon are famous, but history most undefeated military genius fought over 100 battles and lost exactly zero.",
-        7.8,
-        "hook",
-        "push_in"
-      ],
-      [
-        "His name was Khalid ibn al-Walid, famously bestowed the title The Sword of Allah for his tactical brilliance.",
-        7.1,
-        "scene_1",
-        "zoom_out"
-      ],
-      [
-        "In the 7th century, Khalid army faced the two greatest superpowers on Earth at the same time: the Byzantine Empire and the Persian Empire.",
-        8.2,
-        "scene_2",
-        "pan_right"
-      ],
-      [
-        "At the Battle of Walaja, Khalid executed the legendary double envelopment tactic, completely wiping out a Persian army three times his size.",
-        8.1,
-        "scene_3",
-        "push_in"
-      ],
-      [
-        "Then at the Battle of Yarmouk, facing 80,000 elite Roman legionaries, Khalid fast camel cavalry defeated the imperial army in six days.",
-        8.2,
-        "scene_4",
-        "pan_left"
-      ],
-      [
-        "Military historians consider his tactical flanking maneuvers more complex than Hannibal Barca, yet his name is rarely taught in Western schools.",
-        8.2,
-        "scene_5",
-        "punch_zoom"
-      ],
-      [
-        "Subscribe to Dr. Hoot for more untold military titans of human history.",
-        4.3,
-        "outro",
-        "bounce_in"
-      ]
-    ],
-    "scene_queries": {
-      "hook": "Arabian cavalry desert battle painting",
-      "scene_1": "Battle of Yarmouk Byzantine Arab war",
-      "scene_2": "Byzantine legionaries military painting",
-      "scene_3": "Battle of Walaja flanking maneuver map vintage",
-      "scene_4": "Yarmouk river canyon Jordan landscape",
-      "scene_5": "Ancient scimitar Arabian sword antique",
-      "outro": "dr_hoot_pointing"
-    },
-    "keywords": [
-      "KHALID",
-      "WALID",
-      "SWORD",
-      "ALLAH",
-      "UNDEFEATED",
-      "100",
-      "BATTLES",
-      "BYZANTINE",
-      "PERSIAN",
-      "YARMOUK",
-      "SUBSCRIBE"
-    ],
-    "tags": [
-      "#shorts",
-      "#history",
-      "#military",
-      "#generals",
-      "#strategy",
-      "#undefeated",
-      "#warriors",
-      "#facts"
-    ]
-  },
-  {
-    "id": "ulfberht_viking_sword",
-    "title": "The Viking Sword That Shouldn’t Exist ⚔️ #shorts",
-    "hook": "In the 9th century, Viking warriors carried a mysterious sword forged with steel so pure that Europe shouldn’t have been able to make it for another 800 years.",
-    "script": [
-      [
-        "In the 9th century, Viking warriors carried a mysterious sword forged with steel so pure that Europe shouldn’t have been able to make it for another 800 years.",
-        8.0,
-        "hook",
-        "push_in"
-      ],
-      [
-        "Etched into the blade was a cryptic Latin signature: +VLFBERH+T.",
-        6.5,
-        "scene_1",
-        "zoom_out"
-      ],
-      [
-        "While ordinary medieval swords shattered in battle, Ulfberht blades could slice straight through iron shields and armor without bending.",
-        7.8,
-        "scene_2",
-        "pan_right"
-      ],
-      [
-        "Modern X-ray tests revealed the secret: crucible steel heated to 3,000 degrees Fahrenheit—far hotter than any European forge could reach.",
-        8.0,
-        "scene_3",
-        "push_in"
-      ],
-      [
-        "Historians discovered the raw steel likely traveled thousands of miles from Central Asia along secret Viking river trade routes.",
-        7.8,
-        "scene_4",
-        "pan_left"
-      ],
-      [
-        "The blades were so legendary that medieval blacksmiths even forged counterfeit Ulfberht knockoffs—with misspelled names!",
-        7.8,
-        "scene_5",
-        "punch_zoom"
-      ],
-      [
-        "Would you trust a 1,000-year-old Ulfberht blade in battle? Tell Dr. Hoot below!",
-        4.3,
-        "outro",
-        "bounce_in"
-      ]
-    ],
-    "scene_queries": {
-      "hook": "Ulfberht sword Viking blade",
-      "scene_1": "Viking sword museum artifact",
-      "scene_2": "Crucible steel Damascus metal pattern",
-      "scene_3": "Blacksmith medieval forge glowing sparks",
-      "scene_4": "Viking trade routes Volga river map",
-      "scene_5": "Viking warrior sword battle painting",
-      "outro": "dr_hoot_pointing"
-    },
-    "keywords": [
-      "VIKING",
-      "SWORD",
-      "ULFBERHT",
-      "CRUCIBLE",
-      "STEEL",
-      "800",
-      "3000",
-      "SHIELD",
-      "COUNTERFEIT",
-      "FORGE"
-    ],
-    "tags": [
-      "#shorts",
-      "#history",
-      "#vikings",
-      "#swords",
-      "#science",
-      "#mystery",
-      "#archaeology",
-      "#facts"
-    ]
-  },
-  {
-    "id": "baghdad_battery",
-    "title": "The 2,000-Year-Old Battery That Shouldn’t Exist 🔋 #shorts",
-    "hook": "In 1936, archaeologists in Iraq dug up 2,000-year-old clay jars that could actually generate electricity.",
-    "script": [
-      [
-        "In 1936, archaeologists in Iraq dug up 2,000-year-old clay jars that could actually generate electricity.",
-        7.5,
-        "hook",
-        "push_in"
-      ],
-      [
-        "Known as the Baghdad Battery, each jar held a rolled copper cylinder around an iron rod, sealed with asphalt.",
-        7.5,
-        "scene_1",
-        "zoom_out"
-      ],
-      [
-        "When modern scientists filled replicas with vinegar or lemon juice, they produced up to two volts of real electric current.",
-        8.0,
-        "scene_2",
-        "pan_right"
-      ],
-      [
-        "Theories range from ancient electroplating of gold jewelry to medical shock therapy.",
-        7.2,
-        "scene_3",
-        "push_in"
-      ],
-      [
-        "What do you think ancient engineers used the Baghdad Battery for? Tell Dr. Hoot below!",
-        4.3,
-        "outro",
-        "bounce_in"
-      ]
-    ],
-    "scene_queries": {
-      "hook": "Baghdad Battery Iraq artifact",
-      "scene_1": "Parthian Empire pottery Mesopotamia",
-      "scene_2": "Copper cylinder iron rod electricity experiment",
-      "scene_3": "Ancient gold jewelry electroplating artifact",
-      "outro": "dr_hoot_pointing"
-    },
-    "keywords": [
-      "BAGHDAD",
-      "BATTERY",
-      "2000",
-      "ELECTRICITY",
-      "COPPER",
-      "IRON",
-      "VOLTS",
-      "ELECTROPLATING"
-    ],
-    "tags": [
-      "#shorts",
-      "#history",
-      "#science",
-      "#archaeology",
-      "#ancienttech",
-      "#mystery",
-      "#facts"
-    ]
-  },
-  {
-    "id": "karansebes_friendly_fire",
-    "title": "The Night an Army Defeated Itself Over Booze 🍾 #shorts",
-    "hook": "In 1788, a 100,000-man Austrian army accidentally went to war against itself in the dark—and lost.",
-    "script": [
-      [
-        "In 1788, a 100,000-man Austrian army accidentally went to war against itself in the dark—and lost.",
-        7.5,
-        "hook",
-        "push_in"
-      ],
-      [
-        "Hussar scouts crossed a river, bought barrels of schnapps, and refused to share with arriving infantry.",
-        7.5,
-        "scene_1",
-        "zoom_out"
-      ],
-      [
-        "A drunken brawl broke out, a shot fired, and someone yelled Turks—sending panic across the multilingual camp.",
-        8.0,
-        "scene_2",
-        "pan_right"
-      ],
-      [
-        "Artillery opened fire on their own retreating soldiers until the real Ottoman army arrived two days later to an empty battlefield.",
-        8.2,
-        "scene_3",
-        "push_in"
-      ],
-      [
-        "Is this the most chaotic friendly-fire blunder in history? Tell Dr. Hoot below!",
-        4.3,
-        "outro",
-        "bounce_in"
-      ]
-    ],
-    "scene_queries": {
-      "hook": "Battle of Karansebes painting",
-      "scene_1": "Austrian Hussars 18th century uniform",
-      "scene_2": "18th century night battle cannon fire painting",
-      "scene_3": "Ottoman Empire army 18th century",
-      "outro": "dr_hoot_pointing"
-    },
-    "keywords": [
-      "1788",
-      "AUSTRIAN",
-      "ARMY",
-      "SCHNAPPS",
-      "TURKS",
-      "PANIC",
-      "ARTILLERY",
-      "BLUNDER"
-    ],
-    "tags": [
-      "#shorts",
-      "#history",
-      "#military",
-      "#funnyhistory",
-      "#weirdhistory",
-      "#facts"
-    ]
-  },
-  {
-    "id": "olympic_marathon_1904",
-    "title": "The Most Chaotic Olympic Race in History 🏃‍♂️ #shorts",
-    "hook": "In 1904, the Olympic marathon was so chaotic that the winner rode in a car and the runner-up was fed rat poison!",
-    "script": [
-      [
-        "In 1904, the Olympic marathon was so chaotic that the winner rode in a car and the runner-up was fed rat poison!",
-        7.5,
-        "hook",
-        "push_in"
-      ],
-      [
-        "Hosted in scorching St. Louis heat with only one water stop, dust choked the runners.",
-        6.5,
-        "scene_1",
-        "zoom_out"
-      ],
-      [
-        "Fred Lorz hitched a ride in a car for eleven miles—and nearly accepted the gold medal!",
-        6.8,
-        "scene_2",
-        "pan_right"
-      ],
-      [
-        "Meanwhile, Thomas Hicks collapsed from exhaustion, so his coaches injected him with strychnine rat poison and brandy!",
-        7.5,
-        "scene_3",
-        "push_in"
-      ],
-      [
-        "He hallucinated across the finish line to win real Olympic gold!",
-        6.0,
-        "scene_4",
-        "punch_zoom"
-      ],
-      [
-        "Would you survive the 1904 marathon? Tell Dr. Hoot below!",
-        4.2,
-        "outro",
-        "bounce_in"
-      ]
-    ],
-    "scene_queries": {
-      "hook": "1904 Olympic marathon runners St Louis",
-      "scene_1": "Thomas Hicks 1904 Olympic marathon",
-      "scene_2": "Fred Lorz 1904 Olympic marathon",
-      "scene_3": "1904 Summer Olympics St Louis stadium",
-      "scene_4": "Olympic gold medal vintage 1904",
-      "outro": "dr_hoot_pointing"
-    },
-    "keywords": [
-      "1904",
-      "OLYMPIC",
-      "MARATHON",
-      "CHAOTIC",
-      "CAR",
-      "POISON",
-      "GOLD",
-      "MEDAL"
-    ],
-    "tags": [
-      "#shorts",
-      "#history",
-      "#olympics",
-      "#sports",
-      "#weirdhistory",
-      "#funnyhistory",
-      "#facts"
-    ]
-  },
-  {
-    "id": "pepsi_soviet_navy",
-    "title": "How Pepsi Briefly Owned 17 Soviet Submarines 🥤 #shorts",
-    "hook": "In 1989, Pepsi briefly owned the sixth-largest military navy on Earth—all because the Soviet Union wanted soda!",
-    "script": [
-      [
-        "In 1989, Pepsi briefly owned the sixth-largest military navy on Earth—all because the Soviet Union wanted soda!",
-        7.5,
-        "hook",
-        "push_in"
-      ],
-      [
-        "Soviet citizens loved Pepsi, but their currency was worthless outside Russia.",
-        6.2,
-        "scene_1",
-        "zoom_out"
-      ],
-      [
-        "So Moscow traded Stolichnaya vodka—until the US boycotted Soviet goods.",
-        6.2,
-        "scene_2",
-        "pan_right"
-      ],
-      [
-        "In desperation, the USSR offered seventeen submarines, a cruiser, a frigate, and a destroyer for Pepsi syrup!",
-        7.5,
-        "scene_3",
-        "push_in"
-      ],
-      [
-        "Pepsi accepted the fleet and scrapped the warships, joking they disarmed Russia faster than the Pentagon!",
-        7.2,
-        "scene_4",
-        "punch_zoom"
-      ],
-      [
-        "Would you trade a submarine for lifetime soda? Tell Dr. Hoot below!",
-        4.2,
-        "outro",
-        "bounce_in"
-      ]
-    ],
-    "scene_queries": {
-      "hook": "Soviet submarine Cold War naval fleet",
-      "scene_1": "Pepsi vintage cans 1980s",
-      "scene_2": "Kremlin Moscow Red Square vintage",
-      "scene_3": "Soviet Navy warship cruiser",
-      "outro": "dr_hoot_pointing"
-    },
-    "keywords": [
-      "1989",
-      "PEPSI",
-      "SIXTH-LARGEST",
-      "NAVY",
-      "SOVIET",
-      "SODA",
-      "SUBMARINES",
-      "CRUISER",
-      "WARSHIPS",
-      "PENTAGON"
-    ],
-    "tags": [
-      "#shorts",
-      "#history",
-      "#coldwar",
-      "#pepsi",
-      "#weirdhistory",
-      "#business",
-      "#facts"
-    ]
-  },
-  {
-    "id": "julius_caesar_pirates",
-    "title": "The Day Pirates Kidnapped Julius Caesar—And Regretted It 🏴‍☠️ #shorts",
-    "hook": "Pirates once kidnapped a young Julius Caesar—and he actually got offended by how cheap his ransom was!",
-    "script": [
-      [
-        "Pirates once kidnapped a young Julius Caesar—and he actually got offended by how cheap his ransom was!",
+        "Before the Titanic ever hit an iceberg, a massive fire had already been burning inside its hull for ten days!",
         5.8,
         "hook",
         "push_in"
       ],
       [
-        "They demanded twenty talents of silver, so Caesar laughed and told them to ask for fifty instead.",
+        "Deep in Boiler Room Six, hundreds of tons of coal caught fire before the ship even left Southampton.",
         5.6,
         "scene_1",
         "zoom_out"
       ],
       [
-        "For thirty-eight days, he bossed the pirates around, wrote poetry, and joked he'd crucify them all.",
-        5.8,
+        "To avoid delaying the glamorous maiden voyage, officers kept the blaze secret and ordered stokers to shovel it out.",
+        6.0,
         "scene_2",
-        "pan_right"
-      ],
-      [
-        "The pirates thought he was joking—until Rome paid the ransom and Caesar returned with warships.",
-        5.6,
-        "scene_3",
-        "push_in"
-      ],
-      [
-        "He captured every single pirate and kept his promise to the letter.",
-        4.4,
-        "scene_4",
-        "punch_zoom"
-      ],
-      [
-        "Would you negotiate your own ransom higher? Tell Dr. Hoot below!",
-        3.8,
-        "outro",
-        "bounce_in"
-      ]
-    ],
-    "scene_queries": {
-      "hook": "Julius Caesar marble bust Roman",
-      "scene_1": "Ancient Roman silver coins denarius",
-      "scene_2": "Mediterranean pirate ship ancient painting",
-      "scene_3": "Roman trireme warship painting",
-      "scene_4": "Ancient Rome forum ruins",
-      "outro": "dr_hoot_pointing"
-    },
-    "keywords": [
-      "CAESAR",
-      "PIRATES",
-      "RANSOM",
-      "FIFTY",
-      "WARSHIPS",
-      "PROMISE"
-    ],
-    "tags": [
-      "#shorts",
-      "#history",
-      "#rome",
-      "#juliuscaesar",
-      "#weirdhistory",
-      "#facts"
-    ]
-  },
-  {
-    "id": "library_of_alexandria_ships",
-    "title": "How the Library of Alexandria Stole Every Book on Earth 📜 #shorts",
-    "hook": "The Great Library of Alexandria didn't buy most of its books—it legally hijacked them from passing ships!",
-    "script": [
-      [
-        "The Great Library of Alexandria didn't buy most of its books—it legally hijacked them from passing ships!",
-        5.8,
-        "hook",
-        "push_in"
-      ],
-      [
-        "Whenever a merchant ship docked in Egypt, royal guards searched the cargo for every single scroll.",
-        5.6,
-        "scene_1",
         "pan_left"
       ],
       [
-        "Scribes quickly copied the texts by hand, but here's the ruthless twist:",
-        4.8,
-        "scene_2",
-        "zoom_out"
-      ],
-      [
-        "They handed the fresh copies back to the sailors and locked the priceless originals inside the Library!",
-        6.0,
+        "Some historians believe the intense heat weakened the steel bulkhead right near where the iceberg tore through.",
+        5.8,
         "scene_3",
         "push_in"
       ],
       [
-        "Over four hundred thousand scrolls were collected this way—making Alexandria the brain of the ancient world.",
-        6.0,
+        "The fire was only extinguished when the Atlantic Ocean rushed into the ship!",
+        5.0,
         "scene_4",
         "punch_zoom"
       ],
       [
-        "Was that genius or theft? Tell Dr. Hoot in the comments!",
+        "Could Titanic have survived without the fire? Tell Dr. Hoot!",
         3.6,
         "outro",
         "bounce_in"
       ]
     ],
     "scene_queries": {
-      "hook": "Library of Alexandria ancient engraving",
-      "scene_1": "Ancient Egyptian port Alexandria ship",
-      "scene_2": "Ancient papyrus scroll manuscript",
-      "scene_3": "Pharos Lighthouse of Alexandria",
-      "scene_4": "Ancient Greek scrolls library",
-      "outro": "dr_hoot_pointing"
-    },
-    "keywords": [
-      "ALEXANDRIA",
-      "HIJACKED",
-      "SCROLLS",
-      "COPIES",
-      "ORIGINALS",
-      "400,000"
-    ],
-    "tags": [
-      "#shorts",
-      "#history",
-      "#ancientegypt",
-      "#libraryofalexandria",
-      "#facts",
-      "#mystery"
-    ]
-  },
-  {
-    "id": "hannibal_elephants_alps",
-    "title": "How Hannibal Crossed the Alps With 37 War Elephants 🐘 #shorts",
-    "hook": "In 218 BC, Hannibal marched thirty-seven war elephants over the freezing Alps—and melted boulders with wine!",
-    "script": [
-      [
-        "In 218 BC, Hannibal marched thirty-seven war elephants over the freezing Alps—and melted boulders with wine!",
-        6.0,
-        "hook",
-        "push_in"
-      ],
-      [
-        "Rome thought the snowy mountains were an unbreakable wall, so Hannibal attacked from the sky.",
-        5.4,
-        "scene_1",
-        "zoom_out"
-      ],
-      [
-        "When a massive rockslide blocked the narrow cliff trail, his army didn't turn back.",
-        5.2,
-        "scene_2",
-        "pan_right"
-      ],
-      [
-        "They piled huge trees over the boulders, set them ablaze, and poured sour wine onto the glowing stone.",
-        6.0,
-        "scene_3",
-        "push_in"
-      ],
-      [
-        "The thermal shock cracked the rock wide open—letting Hannibal's elephants march straight into Italy!",
-        5.8,
-        "scene_4",
-        "punch_zoom"
-      ],
-      [
-        "Could you survive that march? Tell Dr. Hoot below!",
-        3.6,
-        "outro",
-        "bounce_in"
-      ]
-    ],
-    "scene_queries": {
-      "hook": "Hannibal crossing the Alps painting",
-      "scene_1": "Snowy Alps mountain pass winter",
-      "scene_2": "Carthaginian war elephant illustration",
-      "scene_3": "Ancient Roman army Alps crossing",
-      "scene_4": "Hannibal Barca bust Carthaginian",
-      "outro": "dr_hoot_pointing"
-    },
-    "keywords": [
-      "HANNIBAL",
-      "ELEPHANTS",
-      "ALPS",
-      "BOULDERS",
-      "WINE",
-      "ITALY"
-    ],
-    "tags": [
-      "#shorts",
-      "#history",
-      "#hannibal",
-      "#rome",
-      "#militaryhistory",
-      "#facts"
-    ]
-  },
-  {
-    "id": "titanic_sister_olympic",
-    "title": "The Titanic's Twin Sister Sank a German Submarine 🚢 #shorts",
-    "hook": "Everyone knows the Titanic sank—but its identical twin sister ship actually hunted and sank a German submarine!",
-    "script": [
-      [
-        "Everyone knows the Titanic sank—but its identical twin sister ship actually hunted and sank a German submarine!",
-        6.0,
-        "hook",
-        "push_in"
-      ],
-      [
-        "Her name was the RMS Olympic, and during World War One she was painted in wild dazzle camouflage.",
-        5.6,
-        "scene_1",
-        "zoom_out"
-      ],
-      [
-        "In 1918, a German U-boat surfaced in the dark and aimed torpedoes straight at her hull.",
-        5.4,
-        "scene_2",
-        "pan_left"
-      ],
-      [
-        "Instead of fleeing, Olympic's captain spun the wheel and charged full speed right at the submarine.",
-        5.8,
-        "scene_3",
-        "push_in"
-      ],
-      [
-        "Her giant steel propeller sliced straight through the U-boat, earning her the nickname Old Reliable!",
-        5.6,
-        "scene_4",
-        "punch_zoom"
-      ],
-      [
-        "Did you know Titanic had a twin? Tell Dr. Hoot below!",
-        3.6,
-        "outro",
-        "bounce_in"
-      ]
-    ],
-    "scene_queries": {
-      "hook": "RMS Olympic ocean liner ship",
-      "scene_1": "RMS Olympic dazzle camouflage WWI",
-      "scene_2": "German U-boat submarine World War I",
-      "scene_3": "RMS Olympic at sea vintage photo",
-      "scene_4": "Ocean liner propeller White Star Line",
+      "hook": "RMS Titanic departing Southampton 1912",
+      "scene_1": "Titanic boiler room stokers",
+      "scene_2": "Titanic hull steel plates Belfast",
+      "scene_3": "Iceberg North Atlantic Titanic",
+      "scene_4": "Titanic sinking illustration Willy Stower",
       "outro": "dr_hoot_pointing"
     },
     "keywords": [
       "TITANIC",
-      "OLYMPIC",
-      "SUBMARINE",
-      "U-BOAT",
-      "CHARGED",
-      "PROPELLER"
+      "FIRE",
+      "COAL",
+      "SECRET",
+      "ICEBERG",
+      "STEEL"
     ],
     "tags": [
       "#shorts",
       "#history",
       "#titanic",
-      "#ww1",
+      "#mystery",
       "#ships",
       "#facts"
     ]
   },
   {
-    "id": "chichen_itza_echo",
-    "title": "The Ancient Pyramid That Chirps Like a Sacred Bird 🏛️ #shorts",
-    "hook": "If you clap your hands in front of this thousand-year-old Mayan pyramid, it literally chirps back at you!",
+    "id": "mona_lisa_stolen_famous",
+    "title": "Why the Mona Lisa Was Boring Until Someone Stole It 🖼️ #shorts",
+    "hook": "For four hundred years, the Mona Lisa was just another painting—until a bold 1911 heist made it the most famous art on Earth!",
     "script": [
       [
-        "If you clap your hands in front of this thousand-year-old Mayan pyramid, it literally chirps back at you!",
-        5.8,
+        "For four hundred years, the Mona Lisa was just another painting—until a bold 1911 heist made it the most famous art on Earth!",
+        6.0,
         "hook",
         "push_in"
       ],
       [
-        "At Chichen Itza in Mexico, the massive stone staircase of El Castillo hides an acoustic secret.",
+        "In August 1911, Italian handyman Vincenzo Peruggia hid inside a Louvre broom closet overnight.",
         5.6,
         "scene_1",
         "zoom_out"
       ],
       [
-        "Each narrow stone step bounces sound waves back at slightly different milliseconds.",
-        5.2,
+        "The next morning, he simply unhooked the painting, tucked it under his coat, and walked out the front door!",
+        6.0,
         "scene_2",
         "pan_right"
       ],
       [
-        "Together, those tiny echoes blend into the exact piercing chirp of the sacred quetzal bird!",
+        "It took twenty-eight hours before guards even noticed the empty wall—then newspapers worldwide exploded.",
+        5.8,
+        "scene_3",
+        "push_in"
+      ],
+      [
+        "Thousands lined up at the Louvre just to stare at the blank space where the Mona Lisa used to hang!",
+        5.8,
+        "scene_4",
+        "punch_zoom"
+      ],
+      [
+        "Would you pay millions for a painting? Tell Dr. Hoot!",
+        3.4,
+        "outro",
+        "bounce_in"
+      ]
+    ],
+    "scene_queries": {
+      "hook": "Mona Lisa Leonardo da Vinci",
+      "scene_1": "Louvre Museum Paris 1911",
+      "scene_2": "Vincenzo Peruggia mugshot",
+      "scene_3": "Empty wall Louvre Mona Lisa stolen 1911",
+      "scene_4": "Mona Lisa crowd Louvre",
+      "outro": "dr_hoot_pointing"
+    },
+    "keywords": [
+      "MONA LISA",
+      "1911",
+      "STOLEN",
+      "LOUVRE",
+      "HEIST",
+      "FAMOUS"
+    ],
+    "tags": [
+      "#shorts",
+      "#history",
+      "#art",
+      "#monalisa",
+      "#paris",
+      "#facts"
+    ]
+  },
+  {
+    "id": "napoleon_not_short",
+    "title": "Why Everyone Thinks Napoleon Was Short—When He Wasn't 📏 #shorts",
+    "hook": "Everyone mocks Napoleon for being tiny, but he was actually average height—and British cartoons tricked the whole world!",
+    "script": [
+      [
+        "Everyone mocks Napoleon for being tiny, but he was actually average height—and British cartoons tricked the whole world!",
+        6.0,
+        "hook",
+        "push_in"
+      ],
+      [
+        "Napoleon measured five feet two inches in French inches—which equaled five feet seven in modern British feet!",
+        5.8,
+        "scene_1",
+        "zoom_out"
+      ],
+      [
+        "That made him slightly taller than the average European man of the early 1800s.",
+        5.2,
+        "scene_2",
+        "pan_left"
+      ],
+      [
+        "So why the rumor? He surrounded himself with towering Imperial Guards who were all over six feet tall!",
+        5.8,
+        "scene_3",
+        "push_in"
+      ],
+      [
+        "British cartoonist James Gillray turned that height gap into viral propaganda mocking 'Little Boney'!",
+        5.6,
+        "scene_4",
+        "punch_zoom"
+      ],
+      [
+        "What's the biggest history myth you believed? Tell Dr. Hoot!",
+        3.6,
+        "outro",
+        "bounce_in"
+      ]
+    ],
+    "scene_queries": {
+      "hook": "Napoleon Bonaparte Jacques-Louis David",
+      "scene_1": "James Gillray Napoleon cartoon",
+      "scene_2": "French Imperial Guard Grenadier",
+      "scene_3": "Napoleon at Fontainebleau painting",
+      "scene_4": "Napoleon hat bicorne museum",
+      "outro": "dr_hoot_pointing"
+    },
+    "keywords": [
+      "NAPOLEON",
+      "SHORT",
+      "MYTH",
+      "HEIGHT",
+      "CARTOONS",
+      "PROPAGANDA"
+    ],
+    "tags": [
+      "#shorts",
+      "#history",
+      "#napoleon",
+      "#myths",
+      "#facts",
+      "#weirdhistory"
+    ]
+  },
+  {
+    "id": "king_tut_meteorite_dagger",
+    "title": "Why King Tut Was Buried With a Space Dagger ☄️ #shorts",
+    "hook": "Inside King Tutankhamun's tomb, archaeologists found a gleaming dagger made from metal that fell out of the sky!",
+    "script": [
+      [
+        "Inside King Tutankhamun's tomb, archaeologists found a gleaming dagger made from metal that fell out of the sky!",
+        5.8,
+        "hook",
+        "push_in"
+      ],
+      [
+        "When Howard Carter unwrapped the young Pharaoh in 1925, a gold-handled iron blade lay right beside his thigh.",
+        5.8,
+        "scene_1",
+        "zoom_out"
+      ],
+      [
+        "That was bizarre—because Egypt hadn't entered the Iron Age yet, and iron was rarer than gold!",
+        5.6,
+        "scene_2",
+        "pan_right"
+      ],
+      [
+        "Decades later, X-ray scans revealed high nickel and cobalt levels matching an actual meteorite!",
         5.6,
         "scene_3",
         "push_in"
       ],
       [
-        "Mayan architects engineered natural surround sound centuries before modern speakers existed.",
+        "Ancient Egyptians literally called iron 'metal from heaven' and forged a cosmic blade for their king.",
+        5.6,
+        "scene_4",
+        "punch_zoom"
+      ],
+      [
+        "Coolest ancient weapon ever? Tell Dr. Hoot below!",
+        3.4,
+        "outro",
+        "bounce_in"
+      ]
+    ],
+    "scene_queries": {
+      "hook": "Tutankhamun meteorite dagger",
+      "scene_1": "Tutankhamun golden mask Egypt",
+      "scene_2": "Howard Carter Tutankhamun tomb",
+      "scene_3": "Iron meteorite specimen",
+      "scene_4": "Valley of the Kings Egypt",
+      "outro": "dr_hoot_pointing"
+    },
+    "keywords": [
+      "KING TUT",
+      "DAGGER",
+      "METEORITE",
+      "IRON",
+      "SPACE",
+      "HEAVEN"
+    ],
+    "tags": [
+      "#shorts",
+      "#history",
+      "#egypt",
+      "#kingtut",
+      "#space",
+      "#facts"
+    ]
+  },
+  {
+    "id": "roman_purple_snails",
+    "title": "Why Ancient Kings Wore Purple Made From Sea Snails 🐚 #shorts",
+    "hook": "For thousands of years, wearing a purple shirt was illegal unless you were royalty—and the dye came from rotting sea snails!",
+    "script": [
+      [
+        "For thousands of years, wearing a purple shirt was illegal unless you were royalty—and the dye came from rotting sea snails!",
+        6.0,
+        "hook",
+        "push_in"
+      ],
+      [
+        "Tyrian purple was extracted from tiny Mediterranean sea snails called Murex—and each snail held one drop!",
+        5.8,
+        "scene_1",
+        "zoom_out"
+      ],
+      [
+        "To dye a single Roman toga, workers had to crush twelve thousand snails and boil them in vats for days.",
+        5.8,
+        "scene_2",
+        "pan_left"
+      ],
+      [
+        "The smell was so unbearable that dye factories were banned outside city walls—and the cloth reeked forever.",
+        5.8,
+        "scene_3",
+        "push_in"
+      ],
+      [
+        "Because a pound of purple wool cost more than gold, only emperors were allowed to wear it!",
         5.4,
         "scene_4",
         "punch_zoom"
       ],
       [
-        "How did they calculate that? Tell Dr. Hoot your theory!",
-        3.6,
+        "Would you wear stinky royal purple? Tell Dr. Hoot!",
+        3.4,
         "outro",
         "bounce_in"
       ]
     ],
     "scene_queries": {
-      "hook": "El Castillo Chichen Itza pyramid Mexico",
-      "scene_1": "Chichen Itza stone staircase Maya",
-      "scene_2": "Resplendent quetzal bird Mexico",
-      "scene_3": "Chichen Itza Temple of Kukulcan",
-      "scene_4": "Mayan architecture ruins Yucatan",
+      "hook": "Roman Emperor toga Tyrian purple",
+      "scene_1": "Bolinus brandaris Murex sea snail",
+      "scene_2": "Tyrian purple cloth sample",
+      "scene_3": "Ancient Phoenician port Tyre",
+      "scene_4": "Justinian mosaic Ravenna purple",
       "outro": "dr_hoot_pointing"
     },
     "keywords": [
-      "CHICHEN ITZA",
-      "CHIRPS",
-      "STAIRCASE",
-      "ACOUSTIC",
-      "QUETZAL",
-      "MAYAN"
+      "PURPLE",
+      "SNAILS",
+      "ROYALTY",
+      "12,000",
+      "GOLD",
+      "EMPERORS"
     ],
     "tags": [
       "#shorts",
       "#history",
-      "#maya",
-      "#chichenitza",
-      "#science",
-      "#mystery"
-    ]
-  },
-  {
-    "id": "mount_tambora_1815",
-    "title": "The Volcanic Eruption That Created Frankenstein 🌋 #shorts",
-    "hook": "A single volcanic explosion in Indonesia accidentally forced a teenager to invent Frankenstein!",
-    "script": [
-      [
-        "A single volcanic explosion in Indonesia accidentally forced a teenager to invent Frankenstein!",
-        5.6,
-        "hook",
-        "push_in"
-      ],
-      [
-        "In 1815, Mount Tambora erupted with the force of thirty thousand atomic bombs, blasting ash into the stratosphere.",
-        6.0,
-        "scene_1",
-        "zoom_out"
-      ],
-      [
-        "Global temperatures plummeted, turning the summer of 1816 into freezing rain and nonstop lightning across Europe.",
-        6.0,
-        "scene_2",
-        "pan_left"
-      ],
-      [
-        "Trapped indoors by the endless gloom, eighteen-year-old Mary Shelley challenged her friends to a ghost-story contest.",
-        6.0,
-        "scene_3",
-        "push_in"
-      ],
-      [
-        "Out of that dark, volcanic summer came the world's first science-fiction masterpiece: Frankenstein.",
-        5.6,
-        "scene_4",
-        "punch_zoom"
-      ],
-      [
-        "What's your favorite monster story? Tell Dr. Hoot below!",
-        3.6,
-        "outro",
-        "bounce_in"
-      ]
-    ],
-    "scene_queries": {
-      "hook": "Mount Tambora volcano caldera Indonesia",
-      "scene_1": "Volcanic eruption ash cloud dramatic",
-      "scene_2": "Lake Geneva storm painting 1816",
-      "scene_3": "Mary Shelley portrait painting",
-      "scene_4": "Frankenstein 1831 frontispiece illustration",
-      "outro": "dr_hoot_pointing"
-    },
-    "keywords": [
-      "INDONESIA",
-      "TAMBORA",
-      "1815",
-      "SUMMER",
-      "SHELLEY",
-      "FRANKENSTEIN"
-    ],
-    "tags": [
-      "#shorts",
-      "#history",
-      "#frankenstein",
-      "#volcano",
-      "#literature",
+      "#rome",
+      "#fashion",
+      "#weirdhistory",
       "#facts"
     ]
   },
   {
-    "id": "tarrare_the_human_vacuum",
-    "title": "The French Spy Who Ate Everything—Including Secret Documents 🍽️ #shorts",
-    "hook": "Doctors in 1790s France couldn't explain Tarrare—a man who could eat a quarter of a cow in one sitting!",
+    "id": "pineapple_status_symbol",
+    "title": "When People Rented Pineapples Just to Show Off Wealth 🍍 #shorts",
+    "hook": "In 1700s Europe, pineapples were so insanely expensive that rich people rented them for parties instead of eating them!",
     "script": [
       [
-        "Doctors in 1790s France couldn't explain Tarrare—a man who could eat a quarter of a cow in one sitting!",
-        5.8,
+        "In 1700s Europe, pineapples were so insanely expensive that rich people rented them for parties instead of eating them!",
+        6.0,
         "hook",
         "push_in"
       ],
       [
-        "Despite devouring baskets of apples and raw meat daily, he stayed mysteriously thin and weighed barely a hundred pounds.",
-        6.0,
+        "Shipping a fresh pineapple from the Caribbean without rotting took weeks on wooden sailing ships.",
+        5.4,
         "scene_1",
         "zoom_out"
       ],
       [
-        "So the French army recruited him as a secret courier with the strangest job in military history.",
-        5.6,
+        "A single fruit cost the modern equivalent of eight thousand dollars—more than most workers made in a year.",
+        5.8,
         "scene_2",
         "pan_right"
       ],
       [
-        "Tarrare literally swallowed wooden boxes stuffed with coded war messages and passed them behind enemy lines!",
-        6.0,
+        "So party hosts rented a pineapple for the night, carried it around under their arm, and gave it back!",
+        5.8,
         "scene_3",
         "push_in"
       ],
       [
-        "When Prussians finally caught him, they beat him for hours—before realizing he'd hidden the box inside himself.",
-        5.8,
+        "Architects even carved stone pineapples onto mansions just to flex how rich the owner was.",
+        5.4,
         "scene_4",
         "punch_zoom"
       ],
       [
-        "Could you stomach that mission? Tell Dr. Hoot below!",
-        3.6,
+        "Would you rent a fruit to flex? Tell Dr. Hoot!",
+        3.4,
         "outro",
         "bounce_in"
       ]
     ],
     "scene_queries": {
-      "hook": "18th century French soldier uniform painting",
-      "scene_1": "Old Paris hospital 18th century engraving",
-      "scene_2": "French Revolutionary Army battle painting",
-      "scene_3": "Antique wooden box wax seal letter",
-      "scene_4": "Prussian soldiers 18th century painting",
+      "hook": "Pineapple 18th century botanical illustration",
+      "scene_1": "Georgian dinner party 18th century painting",
+      "scene_2": "Dunmore Pineapple stone folly Scotland",
+      "scene_3": "18th century sailing ship Caribbean",
+      "scene_4": "Fresh pineapple golden fruit",
       "outro": "dr_hoot_pointing"
     },
     "keywords": [
-      "TARRARE",
-      "COW",
-      "THIN",
-      "SPY",
-      "SWALLOWED",
-      "MESSAGES"
+      "1700s",
+      "PINEAPPLE",
+      "RENTED",
+      "$8,000",
+      "FLEX",
+      "WEALTH"
     ],
     "tags": [
       "#shorts",
       "#history",
       "#weirdhistory",
-      "#france",
+      "#wealth",
+      "#foodhistory",
+      "#facts"
+    ]
+  },
+  {
+    "id": "lincoln_secret_service",
+    "title": "The Dark Irony of Lincoln Creating the Secret Service 🎩 #shorts",
+    "hook": "On the exact day Abraham Lincoln was assassinated, he signed the order creating the United States Secret Service!",
+    "script": [
+      [
+        "On the exact day Abraham Lincoln was assassinated, he signed the order creating the United States Secret Service!",
+        5.8,
+        "hook",
+        "push_in"
+      ],
+      [
+        "On April 14, 1865, Lincoln met his cabinet and approved a new agency to fight one huge crisis:",
+        5.6,
+        "scene_1",
+        "zoom_out"
+      ],
+      [
+        "Not bodyguard duty—but counterfeit money, because nearly half of all Civil War cash was fake!",
+        5.6,
+        "scene_2",
+        "pan_left"
+      ],
+      [
+        "That very night at Ford's Theatre, John Wilkes Booth shot Lincoln while he sat unprotected.",
+        5.6,
+        "scene_3",
+        "push_in"
+      ],
+      [
+        "The Secret Service didn't even start protecting presidents until thirty-six years later, in 1901!",
+        5.6,
+        "scene_4",
+        "punch_zoom"
+      ],
+      [
+        "Did you know the Secret Service started for cash? Tell Dr. Hoot!",
+        3.6,
+        "outro",
+        "bounce_in"
+      ]
+    ],
+    "scene_queries": {
+      "hook": "Abraham Lincoln portrait 1865",
+      "scene_1": "Civil War counterfeit banknotes US",
+      "scene_2": "Fords Theatre Washington 1865",
+      "scene_3": "John Wilkes Booth portrait",
+      "scene_4": "US Secret Service badge",
+      "outro": "dr_hoot_pointing"
+    },
+    "keywords": [
+      "LINCOLN",
+      "APRIL 14",
+      "SECRET SERVICE",
+      "COUNTERFEIT",
+      "BOOTH",
+      "1901"
+    ],
+    "tags": [
+      "#shorts",
+      "#history",
+      "#lincoln",
+      "#usa",
+      "#irony",
+      "#facts"
+    ]
+  },
+  {
+    "id": "stonehenge_acoustic_echo",
+    "title": "The Hidden Sound Illusion Built Inside Stonehenge 🪨 #shorts",
+    "hook": "Scientists built a scale model of Stonehenge—and discovered its giant stones work like an ancient amphitheater!",
+    "script": [
+      [
+        "Scientists built a scale model of Stonehenge—and discovered its giant stones work like an ancient amphitheater!",
+        5.8,
+        "hook",
+        "push_in"
+      ],
+      [
+        "In 2020, acoustic engineers 3D-printed a precise 1:12 replica of all 157 original stones.",
+        5.6,
+        "scene_1",
+        "zoom_out"
+      ],
+      [
+        "When they tested voices inside the circle, sound bounced cleanly off the curved sarsen stones—boosting volume!",
+        5.8,
+        "scene_2",
+        "pan_right"
+      ],
+      [
+        "Yet anyone standing just outside the stone ring could barely hear a single whisper happening inside.",
+        5.6,
+        "scene_3",
+        "push_in"
+      ],
+      [
+        "Five thousand years ago, builders engineered a private acoustic chamber with zero modern tools!",
+        5.6,
+        "scene_4",
+        "punch_zoom"
+      ],
+      [
+        "Why was Stonehenge built? Tell Dr. Hoot your theory!",
+        3.6,
+        "outro",
+        "bounce_in"
+      ]
+    ],
+    "scene_queries": {
+      "hook": "Stonehenge Wiltshire England sunrise",
+      "scene_1": "Stonehenge sarsen stones close up",
+      "scene_2": "Stonehenge aerial circle layout",
+      "scene_3": "Neolithic Britain monument ruins",
+      "scene_4": "Stonehenge twilight silhouette",
+      "outro": "dr_hoot_pointing"
+    },
+    "keywords": [
+      "STONEHENGE",
+      "ACOUSTIC",
+      "MODEL",
+      "VOLUME",
+      "WHISPER",
+      "ENGINEERED"
+    ],
+    "tags": [
+      "#shorts",
+      "#history",
+      "#stonehenge",
+      "#science",
       "#mystery",
+      "#facts"
+    ]
+  },
+  {
+    "id": "chernobyl_elephants_foot",
+    "title": "The Most Dangerous Object on Earth That Kills in Minutes ☢️ #shorts",
+    "hook": "Deep beneath Chernobyl sits a solid lump of melted nuclear fuel—and looking at it once used to be fatal!",
+    "script": [
+      [
+        "Deep beneath Chernobyl sits a solid lump of melted nuclear fuel—and looking at it once used to be fatal!",
+        5.8,
+        "hook",
+        "push_in"
+      ],
+      [
+        "After the 1986 reactor meltdown, molten uranium burned through concrete and hardened into a wrinkled mass.",
+        5.8,
+        "scene_1",
+        "zoom_out"
+      ],
+      [
+        "Workers nicknamed it the Elephant's Foot—and when first found, just five minutes beside it meant certain death.",
+        6.0,
+        "scene_2",
+        "pan_left"
+      ],
+      [
+        "Its radiation was so intense that cameras malfunctioned, forcing scientists to photograph it using a mirror!",
+        5.8,
+        "scene_3",
+        "push_in"
+      ],
+      [
+        "Nearly forty years later, it is still warm to the touch and will stay lethal for centuries.",
+        5.4,
+        "scene_4",
+        "punch_zoom"
+      ],
+      [
+        "Would you enter the Chernobyl basement? Tell Dr. Hoot!",
+        3.6,
+        "outro",
+        "bounce_in"
+      ]
+    ],
+    "scene_queries": {
+      "hook": "Chernobyl nuclear power plant reactor 4",
+      "scene_1": "Pripyat Chernobyl abandoned city",
+      "scene_2": "Chernobyl liquidators 1986",
+      "scene_3": "Nuclear reactor control room vintage",
+      "scene_4": "Chernobyl New Safe Confinement",
+      "outro": "dr_hoot_pointing"
+    },
+    "keywords": [
+      "CHERNOBYL",
+      "1986",
+      "ELEPHANT'S FOOT",
+      "FATAL",
+      "MIRROR",
+      "LETHAL"
+    ],
+    "tags": [
+      "#shorts",
+      "#history",
+      "#chernobyl",
+      "#science",
+      "#mystery",
+      "#facts"
+    ]
+  },
+  {
+    "id": "nikola_tesla_earthquake_machine",
+    "title": "The Pocket Machine Tesla Claimed Could Shake Buildings ⚡ #shorts",
+    "hook": "In 1898, Nikola Tesla claimed a tiny steam oscillator in his pocket nearly shook his entire Manhattan lab to rubble!",
+    "script": [
+      [
+        "In 1898, Nikola Tesla claimed a tiny steam oscillator in his pocket nearly shook his entire Manhattan lab to rubble!",
+        6.0,
+        "hook",
+        "push_in"
+      ],
+      [
+        "Tesla attached a small piston device to an iron pillar and tuned it to the building's natural frequency.",
+        5.8,
+        "scene_1",
+        "zoom_out"
+      ],
+      [
+        "Moments later, windows shattered, pipes groaned, and neighbors panicked thinking an earthquake had struck New York!",
+        6.0,
+        "scene_2",
+        "pan_right"
+      ],
+      [
+        "As police stormed up the stairs, Tesla grabbed a sledgehammer and smashed his own machine to stop it.",
+        5.8,
+        "scene_3",
+        "push_in"
+      ],
+      [
+        "Whether exaggerated or real, resonance physics really can collapse steel bridges with tiny rhythmic pushes!",
+        5.8,
+        "scene_4",
+        "punch_zoom"
+      ],
+      [
+        "Do you think Tesla built it? Tell Dr. Hoot below!",
+        3.4,
+        "outro",
+        "bounce_in"
+      ]
+    ],
+    "scene_queries": {
+      "hook": "Nikola Tesla portrait 1890s",
+      "scene_1": "Nikola Tesla Colorado Springs lab",
+      "scene_2": "Manhattan street 1890s vintage",
+      "scene_3": "Tesla oscillator mechanical patent",
+      "scene_4": "Tacoma Narrows Bridge resonance",
+      "outro": "dr_hoot_pointing"
+    },
+    "keywords": [
+      "1898",
+      "TESLA",
+      "EARTHQUAKE",
+      "FREQUENCY",
+      "SLEDGEHAMMER",
+      "RESONANCE"
+    ],
+    "tags": [
+      "#shorts",
+      "#history",
+      "#nikolatesla",
+      "#science",
+      "#physics",
+      "#facts"
+    ]
+  },
+  {
+    "id": "ancient_rome_fast_food",
+    "title": "Inside Ancient Rome's 2,000-Year-Old Fast Food Drive-Thru 🍲 #shorts",
+    "hook": "When archaeologists excavated Pompeii, they uncovered a brightly painted ancient fast-food counter with leftovers still inside!",
+    "script": [
+      [
+        "When archaeologists excavated Pompeii, they uncovered a brightly painted ancient fast-food counter with leftovers still inside!",
+        6.0,
+        "hook",
+        "push_in"
+      ],
+      [
+        "Called a thermopolium, these street-side snack bars served hot stews, wine, and fried fish to busy Romans.",
+        5.8,
+        "scene_1",
+        "zoom_out"
+      ],
+      [
+        "Most city apartments had no kitchens, so working-class Romans grabbed takeout right from clay jars sunk in marble.",
+        6.0,
+        "scene_2",
+        "pan_left"
+      ],
+      [
+        "Fresco paintings on the counter acted like picture menus—showing ducks, roosters, and even a warning dog!",
+        5.8,
+        "scene_3",
+        "push_in"
+      ],
+      [
+        "Fast food didn't start in the 1950s—Romans were ordering takeout two thousand years ago!",
+        5.4,
+        "scene_4",
+        "punch_zoom"
+      ],
+      [
+        "Would you eat Roman street food? Tell Dr. Hoot!",
+        3.4,
+        "outro",
+        "bounce_in"
+      ]
+    ],
+    "scene_queries": {
+      "hook": "Pompeii thermopolium fresco counter",
+      "scene_1": "Thermopolium Pompeii clay jars",
+      "scene_2": "Pompeii ancient street ruins",
+      "scene_3": "Roman fresco still life food",
+      "scene_4": "Mount Vesuvius Pompeii ruins",
+      "outro": "dr_hoot_pointing"
+    },
+    "keywords": [
+      "POMPEII",
+      "FAST FOOD",
+      "THERMOPOLIUM",
+      "TAKEOUT",
+      "MENUS",
+      "ROMANS"
+    ],
+    "tags": [
+      "#shorts",
+      "#history",
+      "#rome",
+      "#pompeii",
+      "#foodhistory",
+      "#facts"
+    ]
+  },
+  {
+    "id": "viking_sunstone_navigation",
+    "title": "The Magic Crystal Vikings Used Without a Compass 💎 #shorts",
+    "hook": "Viking legends spoke of a magical 'sunstone' that revealed the sun's location even through thick ocean fog!",
+    "script": [
+      [
+        "Viking legends spoke of a magical 'sunstone' that revealed the sun's location even through thick ocean fog!",
+        5.8,
+        "hook",
+        "push_in"
+      ],
+      [
+        "For centuries, historians thought it was pure Norse mythology—until a crystal was found on an old shipwreck.",
+        5.8,
+        "scene_1",
+        "zoom_out"
+      ],
+      [
+        "It was Iceland spar—a transparent calcite crystal that splits polarized skylight into two beams.",
+        5.6,
+        "scene_2",
+        "pan_right"
+      ],
+      [
+        "By rotating the crystal overhead until both beams matched in brightness, sailors could pinpoint the hidden sun!",
+        5.8,
+        "scene_3",
+        "push_in"
+      ],
+      [
+        "Modern tests proved Viking navigators could cross the Atlantic with shocking 92% accuracy!",
+        5.4,
+        "scene_4",
+        "punch_zoom"
+      ],
+      [
+        "How smart were the Vikings? Tell Dr. Hoot below!",
+        3.4,
+        "outro",
+        "bounce_in"
+      ]
+    ],
+    "scene_queries": {
+      "hook": "Viking longship stormy ocean painting",
+      "scene_1": "Iceland spar calcite crystal",
+      "scene_2": "Oseberg Viking ship museum",
+      "scene_3": "North Atlantic ocean fog",
+      "scene_4": "Viking compass Vegvisir stone",
+      "outro": "dr_hoot_pointing"
+    },
+    "keywords": [
+      "VIKINGS",
+      "SUNSTONE",
+      "FOG",
+      "CRYSTAL",
+      "SUN",
+      "92%"
+    ],
+    "tags": [
+      "#shorts",
+      "#history",
+      "#vikings",
+      "#science",
+      "#navigation",
+      "#facts"
+    ]
+  },
+  {
+    "id": "great_wall_sticky_rice",
+    "title": "Why the Great Wall of China Was Built With Sticky Rice 🍚 #shorts",
+    "hook": "Parts of the Great Wall of China have survived centuries of earthquakes—because ancient builders mixed sticky rice into the mortar!",
+    "script": [
+      [
+        "Parts of the Great Wall of China have survived centuries of earthquakes—because ancient builders mixed sticky rice into the mortar!",
+        6.0,
+        "hook",
+        "push_in"
+      ],
+      [
+        "During the Ming Dynasty, workers cooked sticky rice soup and blended it directly with slaked lime.",
+        5.6,
+        "scene_1",
+        "zoom_out"
+      ],
+      [
+        "Chemists discovered that amylopectin in rice reacts with lime to create super-dense calcium carbonate crystals.",
+        5.8,
+        "scene_2",
+        "pan_left"
+      ],
+      [
+        "That bio-mortar sealed cracks tighter than plain stone cement and resisted weeds and tremors for six hundred years!",
+        6.0,
+        "scene_3",
+        "push_in"
+      ],
+      [
+        "Modern engineers now study Ming sticky-rice mortar to repair fragile historic monuments.",
+        5.2,
+        "scene_4",
+        "punch_zoom"
+      ],
+      [
+        "Food as super-glue—crazy right? Tell Dr. Hoot!",
+        3.4,
+        "outro",
+        "bounce_in"
+      ]
+    ],
+    "scene_queries": {
+      "hook": "Great Wall of China mountains",
+      "scene_1": "Great Wall Jinshanling Ming Dynasty",
+      "scene_2": "Sticky rice glutinous bowl",
+      "scene_3": "Great Wall watchtower brick mortar",
+      "scene_4": "Great Wall aerial sunrise",
+      "outro": "dr_hoot_pointing"
+    },
+    "keywords": [
+      "GREAT WALL",
+      "STICKY RICE",
+      "MORTAR",
+      "MING",
+      "EARTHQUAKES",
+      "600 YEARS"
+    ],
+    "tags": [
+      "#shorts",
+      "#history",
+      "#china",
+      "#greatwall",
+      "#engineering",
+      "#facts"
+    ]
+  },
+  {
+    "id": "marie_curie_glowing_notebooks",
+    "title": "Why Marie Curie's Notebooks Are Still Radioactive Today 📓 #shorts",
+    "hook": "Over a century after Marie Curie's death, her personal lab notebooks are still locked inside lead-lined boxes!",
+    "script": [
+      [
+        "Over a century after Marie Curie's death, her personal lab notebooks are still locked inside lead-lined boxes!",
+        5.8,
+        "hook",
+        "push_in"
+      ],
+      [
+        "In the 1890s, Marie and Pierre Curie worked in a leaky shed discovering polonium and radium by hand.",
+        5.6,
+        "scene_1",
+        "zoom_out"
+      ],
+      [
+        "Nobody knew radiation was deadly yet—Marie even carried glowing test tubes in her coat pockets!",
+        5.6,
+        "scene_2",
+        "pan_right"
+      ],
+      [
+        "Her papers, furniture, and cookbooks absorbed radium-226, which has a half-life of sixteen hundred years.",
+        5.8,
+        "scene_3",
+        "push_in"
+      ],
+      [
+        "Anyone wanting to read her notes in Paris today must wear protective gear and sign a liability waiver!",
+        5.8,
+        "scene_4",
+        "punch_zoom"
+      ],
+      [
+        "Would you sign that waiver? Tell Dr. Hoot below!",
+        3.4,
+        "outro",
+        "bounce_in"
+      ]
+    ],
+    "scene_queries": {
+      "hook": "Marie Curie laboratory portrait",
+      "scene_1": "Marie and Pierre Curie lab Paris",
+      "scene_2": "Radium glowing glass vial",
+      "scene_3": "Bibliotheque nationale de France Paris",
+      "scene_4": "Marie Curie Nobel Prize portrait",
+      "outro": "dr_hoot_pointing"
+    },
+    "keywords": [
+      "MARIE CURIE",
+      "NOTEBOOKS",
+      "LEAD",
+      "RADIUM",
+      "1,600 YEARS",
+      "WAIVER"
+    ],
+    "tags": [
+      "#shorts",
+      "#history",
+      "#science",
+      "#mariecurie",
+      "#physics",
+      "#facts"
+    ]
+  },
+  {
+    "id": "apollo_11_felt_tip_pen",
+    "title": "How a Dollar Felt-Tip Pen Saved Apollo 11 From the Moon 🚀 #shorts",
+    "hook": "Neil Armstrong and Buzz Aldrin were nearly stranded on the Moon forever—until a cheap felt-tip pen saved their lives!",
+    "script": [
+      [
+        "Neil Armstrong and Buzz Aldrin were nearly stranded on the Moon forever—until a cheap felt-tip pen saved their lives!",
+        6.0,
+        "hook",
+        "push_in"
+      ],
+      [
+        "Inside the cramped lunar lander, Buzz Aldrin's bulky spacesuit accidentally snapped off the engine arming switch.",
+        5.8,
+        "scene_1",
+        "zoom_out"
+      ],
+      [
+        "Without that tiny plastic toggle, the ascent engine wouldn't fire to lift them back to orbit.",
+        5.4,
+        "scene_2",
+        "pan_left"
+      ],
+      [
+        "Using a metal screwdriver risked a fatal short circuit—so Aldrin jammed a Duro felt-tip marker into the hole!",
+        6.0,
+        "scene_3",
+        "push_in"
+      ],
+      [
+        "The switch clicked, the engine roared to life, and Aldrin kept that lucky pen for decades!",
+        5.4,
+        "scene_4",
+        "punch_zoom"
+      ],
+      [
+        "Best MacGyver moment in history? Tell Dr. Hoot!",
+        3.4,
+        "outro",
+        "bounce_in"
+      ]
+    ],
+    "scene_queries": {
+      "hook": "Apollo 11 Lunar Module Eagle Moon",
+      "scene_1": "Buzz Aldrin Moon spacesuit Apollo 11",
+      "scene_2": "Apollo Lunar Module cockpit switches",
+      "scene_3": "Apollo 11 ascent stage liftoff",
+      "scene_4": "Neil Armstrong Buzz Aldrin Moon",
+      "outro": "dr_hoot_pointing"
+    },
+    "keywords": [
+      "APOLLO 11",
+      "STRANDED",
+      "SWITCH",
+      "PEN",
+      "ENGINE",
+      "SAVED"
+    ],
+    "tags": [
+      "#shorts",
+      "#history",
+      "#space",
+      "#apollo11",
+      "#nasa",
+      "#facts"
+    ]
+  },
+  {
+    "id": "ancient_greek_steam_engine",
+    "title": "The Ancient Greek Steam Engine Built 1,700 Years Too Early ⚙️ #shorts",
+    "hook": "Ancient Greeks actually invented a working steam engine in the first century AD—and mostly used it as a party toy!",
+    "script": [
+      [
+        "Ancient Greeks actually invented a working steam engine in the first century AD—and mostly used it as a party toy!",
+        5.8,
+        "hook",
+        "push_in"
+      ],
+      [
+        "Called the aeolipile, it was built by Hero of Alexandria using a sealed copper cauldron and a spinning sphere.",
+        5.8,
+        "scene_1",
+        "zoom_out"
+      ],
+      [
+        "As water boiled underneath, twin curved nozzles blasted steam sideways, spinning the metal ball at high speed.",
+        5.8,
+        "scene_2",
+        "pan_right"
+      ],
+      [
+        "Because slave labor was cheap, nobody bothered hooking the engine up to wagons, mills, or ships.",
+        5.6,
+        "scene_3",
+        "push_in"
+      ],
+      [
+        "Imagine if Rome had sparked the Industrial Revolution two thousand years ago!",
+        5.0,
+        "scene_4",
+        "punch_zoom"
+      ],
+      [
+        "Where would humanity be today? Tell Dr. Hoot!",
+        3.4,
+        "outro",
+        "bounce_in"
+      ]
+    ],
+    "scene_queries": {
+      "hook": "Hero of Alexandria aeolipile steam engine",
+      "scene_1": "Ancient Alexandria Egypt engraving",
+      "scene_2": "Aeolipile spinning sphere diagram",
+      "scene_3": "Ancient Greek bronze machinery",
+      "scene_4": "Steam locomotive 19th century",
+      "outro": "dr_hoot_pointing"
+    },
+    "keywords": [
+      "GREEKS",
+      "STEAM ENGINE",
+      "AEOLIPILE",
+      "ALEXANDRIA",
+      "TOY",
+      "1,700 YEARS"
+    ],
+    "tags": [
+      "#shorts",
+      "#history",
+      "#ancientgreece",
+      "#science",
+      "#inventions",
+      "#facts"
+    ]
+  },
+  {
+    "id": "london_stink_1858",
+    "title": "The Summer London Smelled So Bad Parliament Nearly Fled 🤢 #shorts",
+    "hook": "In 1858, London's river smelled so horrifying that politicians soaked curtains in bleach just to stay inside Parliament!",
+    "script": [
+      [
+        "In 1858, London's river smelled so horrifying that politicians soaked curtains in bleach just to stay inside Parliament!",
+        6.0,
+        "hook",
+        "push_in"
+      ],
+      [
+        "Called The Great Stink, a brutal summer heatwave turned the sewage-filled River Thames into bubbling sludge.",
+        5.8,
+        "scene_1",
+        "zoom_out"
+      ],
+      [
+        "Two million Londoners dumped everything into the river—while drinking from the exact same water!",
+        5.4,
+        "scene_2",
+        "pan_left"
+      ],
+      [
+        "Lawmakers gagged through debates until they finally approved Joseph Bazalgette's giant underground sewer network.",
+        5.8,
+        "scene_3",
+        "push_in"
+      ],
+      [
+        "That disgusting summer wiped out cholera outbreaks and built the modern London sewers still used today!",
+        5.6,
+        "scene_4",
+        "punch_zoom"
+      ],
+      [
+        "Could you survive the Great Stink? Tell Dr. Hoot!",
+        3.4,
+        "outro",
+        "bounce_in"
+      ]
+    ],
+    "scene_queries": {
+      "hook": "River Thames London 1858 Father Thames Punch",
+      "scene_1": "Palace of Westminster Thames 1858",
+      "scene_2": "Joseph Bazalgette portrait",
+      "scene_3": "London Victorian sewer construction",
+      "scene_4": "Victorian London fog bridge",
+      "outro": "dr_hoot_pointing"
+    },
+    "keywords": [
+      "1858",
+      "GREAT STINK",
+      "THAMES",
+      "BLEACH",
+      "SEWER",
+      "CHOLERA"
+    ],
+    "tags": [
+      "#shorts",
+      "#history",
+      "#london",
+      "#victorian",
+      "#weirdhistory",
+      "#facts"
+    ]
+  },
+  {
+    "id": "chewing_gum_5000_years",
+    "title": "The 5,000-Year-Old Chewing Gum With Human DNA Inside 🧬 #shorts",
+    "hook": "Archaeologists in Denmark found a five-thousand-year-old piece of chewing gum—and extracted an entire human genome from it!",
+    "script": [
+      [
+        "Archaeologists in Denmark found a five-thousand-year-old piece of chewing gum—and extracted an entire human genome from it!",
+        6.0,
+        "hook",
+        "push_in"
+      ],
+      [
+        "The black lump was heated birch bark pitch—chewed by Stone Age people to soften glue or soothe toothaches.",
+        5.8,
+        "scene_1",
+        "zoom_out"
+      ],
+      [
+        "Locked inside the fossilized saliva was the complete DNA of a girl who lived 5,700 years ago!",
+        5.6,
+        "scene_2",
+        "pan_right"
+      ],
+      [
+        "Scientists learned she had dark skin, dark hair, blue eyes, and had just eaten hazelnuts and duck.",
+        5.6,
+        "scene_3",
+        "push_in"
+      ],
+      [
+        "All of that revealed without ever finding a single bone—just one discarded piece of Stone Age gum!",
+        5.6,
+        "scene_4",
+        "punch_zoom"
+      ],
+      [
+        "Wild what DNA can reveal—right? Tell Dr. Hoot!",
+        3.4,
+        "outro",
+        "bounce_in"
+      ]
+    ],
+    "scene_queries": {
+      "hook": "Birch bark tar Neolithic chewing gum",
+      "scene_1": "Lolland Denmark archaeological excavation",
+      "scene_2": "DNA double helix genetics",
+      "scene_3": "Silver birch tree bark",
+      "scene_4": "Neolithic flint tools Denmark",
+      "outro": "dr_hoot_pointing"
+    },
+    "keywords": [
+      "5,000 YEARS",
+      "CHEWING GUM",
+      "DNA",
+      "BIRCH",
+      "BLUE EYES",
+      "BONE"
+    ],
+    "tags": [
+      "#shorts",
+      "#history",
+      "#archaeology",
+      "#science",
+      "#dna",
+      "#facts"
+    ]
+  },
+  {
+    "id": "edison_elephants_war",
+    "title": "How Edison Used Fear to Battle Nikola Tesla ⚡ #shorts",
+    "hook": "In the late 1880s, Thomas Edison waged a ruthless propaganda war to prove his rival Nikola Tesla's electricity was deadly!",
+    "script": [
+      [
+        "In the late 1880s, Thomas Edison waged a ruthless propaganda war to prove his rival Nikola Tesla's electricity was deadly!",
+        6.0,
+        "hook",
+        "push_in"
+      ],
+      [
+        "Edison backed Direct Current, while Tesla and George Westinghouse championed cheaper Alternating Current.",
+        5.6,
+        "scene_1",
+        "zoom_out"
+      ],
+      [
+        "To scare the public, Edison's camp staged grim public demonstrations electrocuting stray animals using AC power.",
+        5.8,
+        "scene_2",
+        "pan_left"
+      ],
+      [
+        "They even secretly funded the invention of the first electric chair just to link AC electricity with death!",
+        5.8,
+        "scene_3",
+        "push_in"
+      ],
+      [
+        "Despite the smear campaign, Tesla's AC power lit up the 1893 World's Fair and won the planet!",
+        5.4,
+        "scene_4",
+        "punch_zoom"
+      ],
+      [
+        "Team Edison or Team Tesla? Tell Dr. Hoot below!",
+        3.4,
+        "outro",
+        "bounce_in"
+      ]
+    ],
+    "scene_queries": {
+      "hook": "Thomas Edison 1880s portrait",
+      "scene_1": "Nikola Tesla Westinghouse portrait",
+      "scene_2": "1893 Chicago Worlds Fair electricity",
+      "scene_3": "Niagara Falls hydroelectric Tesla",
+      "scene_4": "Vintage light bulb Edison",
+      "outro": "dr_hoot_pointing"
+    },
+    "keywords": [
+      "1880s",
+      "EDISON",
+      "TESLA",
+      "WAR",
+      "ELECTRIC",
+      "1893"
+    ],
+    "tags": [
+      "#shorts",
+      "#history",
+      "#edison",
+      "#tesla",
+      "#science",
+      "#facts"
+    ]
+  },
+  {
+    "id": "venice_quarantine_origin",
+    "title": "How Venice Invented the Word Quarantine From 40 Days ⛵ #shorts",
+    "hook": "Every time you hear the word 'quarantine,' you're actually speaking 14th-century Venetian Italian!",
+    "script": [
+      [
+        "Every time you hear the word 'quarantine,' you're actually speaking 14th-century Venetian Italian!",
+        5.6,
+        "hook",
+        "push_in"
+      ],
+      [
+        "During the Black Death in 1377, port cities realized ships arriving from plague zones were spreading invisible death.",
+        5.8,
+        "scene_1",
+        "zoom_out"
+      ],
+      [
+        "At first, officials forced arriving sailors to anchor offshore for thirty days—called a 'trentino.'",
+        5.6,
+        "scene_2",
+        "pan_right"
+      ],
+      [
+        "When thirty days wasn't enough, Venice extended the isolation to forty days: 'quarantena' in Italian!",
+        5.6,
+        "scene_3",
+        "push_in"
+      ],
+      [
+        "Quarantena literally means forty—and six hundred years later, the whole world still uses Venice's word.",
+        5.6,
+        "scene_4",
+        "punch_zoom"
+      ],
+      [
+        "Did you know where quarantine came from? Tell Dr. Hoot!",
+        3.6,
+        "outro",
+        "bounce_in"
+      ]
+    ],
+    "scene_queries": {
+      "hook": "Venice Grand Canal medieval painting",
+      "scene_1": "Lazzaretto Vecchio Venice island",
+      "scene_2": "14th century Venetian merchant ship",
+      "scene_3": "Venice Doges Palace historic",
+      "scene_4": "Plague doctor mask Venice",
+      "outro": "dr_hoot_pointing"
+    },
+    "keywords": [
+      "QUARANTINE",
+      "VENICE",
+      "1377",
+      "FORTY",
+      "QUARANTENA",
+      "600 YEARS"
+    ],
+    "tags": [
+      "#shorts",
+      "#history",
+      "#venice",
+      "#etymology",
+      "#facts",
+      "#weirdhistory"
+    ]
+  },
+  {
+    "id": "sahara_green_past",
+    "title": "When the Sahara Desert Was a Lush Jungle With Lakes 🌴 #shorts",
+    "hook": "Just six thousand years ago, the Sahara Desert wasn't sand at all—it was a green paradise filled with hippos and lakes!",
+    "script": [
+      [
+        "Just six thousand years ago, the Sahara Desert wasn't sand at all—it was a green paradise filled with hippos and lakes!",
+        6.0,
+        "hook",
+        "push_in"
+      ],
+      [
+        "Deep in the driest desert on Earth, rock paintings show ancient people swimming and herding cattle.",
+        5.6,
+        "scene_1",
+        "zoom_out"
+      ],
+      [
+        "Satellite radar even uncovered massive dried riverbeds and Lake Mega-Chad—once bigger than the Caspian Sea!",
+        5.8,
+        "scene_2",
+        "pan_left"
+      ],
+      [
+        "A tiny shift in Earth's axial tilt pulled monsoons north, turning sand dunes into lush savanna.",
+        5.6,
+        "scene_3",
+        "push_in"
+      ],
+      [
+        "And in about fifteen thousand years, Earth's wobble will turn the Sahara green all over again!",
+        5.6,
+        "scene_4",
+        "punch_zoom"
+      ],
+      [
+        "Would you visit a green Sahara? Tell Dr. Hoot!",
+        3.4,
+        "outro",
+        "bounce_in"
+      ]
+    ],
+    "scene_queries": {
+      "hook": "Sahara Desert sand dunes aerial",
+      "scene_1": "Tassili nAjjer rock art swimmers",
+      "scene_2": "Ennedi Plateau Chad oasis",
+      "scene_3": "African savanna lake hippos",
+      "scene_4": "Earth axial tilt orbit diagram",
+      "outro": "dr_hoot_pointing"
+    },
+    "keywords": [
+      "SAHARA",
+      "6,000 YEARS",
+      "GREEN",
+      "HIPPOS",
+      "TILT",
+      "PARADISE"
+    ],
+    "tags": [
+      "#shorts",
+      "#history",
+      "#science",
+      "#sahara",
+      "#earth",
       "#facts"
     ]
   }
